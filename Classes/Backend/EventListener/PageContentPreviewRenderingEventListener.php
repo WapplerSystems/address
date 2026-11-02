@@ -142,7 +142,7 @@ final class PageContentPreviewRenderingEventListener
         if ($this->getFieldFromFlexform('settings.selectedAddresses') === null) {
             return;
         }
-        $addressRecords = GeneralUtility::intExplode(',', $this->getFieldFromFlexform('settings.selectedAddresses'), true);
+        $addressRecords = GeneralUtility::intExplode(',', (string)$this->getFieldFromFlexform('settings.selectedAddresses'), true);
         if (count($addressRecords) > 0) {
 
             foreach ($addressRecords as $id) {
@@ -377,7 +377,7 @@ final class PageContentPreviewRenderingEventListener
      */
     public function getCategorySettings($showCategoryMode = true)
     {
-        $categories = GeneralUtility::intExplode(',', $this->getFieldFromFlexform('settings.categories'), true);
+        $categories = GeneralUtility::intExplode(',', (string)$this->getFieldFromFlexform('settings.categories'), true);
         if (count($categories) > 0) {
             $categoriesOut = [];
             foreach ($categories as $id) {
@@ -430,7 +430,7 @@ final class PageContentPreviewRenderingEventListener
         if ($usedTags === null) {
             return;
         }
-        $tags = GeneralUtility::intExplode(',', $usedTags, true);
+        $tags = GeneralUtility::intExplode(',', (string)$usedTags, true);
         if (count($tags) === 0) {
             return;
         }
@@ -583,7 +583,7 @@ final class PageContentPreviewRenderingEventListener
         $value = $this->getFieldFromFlexform('settings.startingpoint');
 
         if (!empty($value)) {
-            $pageIds = GeneralUtility::intExplode(',', $value, true);
+            $pageIds = GeneralUtility::intExplode(',', (string)$value, true);
             $pagesOut = [];
 
             foreach ($pageIds as $id) {
@@ -689,6 +689,14 @@ final class PageContentPreviewRenderingEventListener
             }
             if ($value instanceof RecordInterface) {
                 return (string)$value->getUid();
+            }
+            if (is_array($value)) {
+                // Category fields resolve to a plain list of records.
+                $uids = [];
+                foreach ($value as $item) {
+                    $uids[] = $item instanceof RecordInterface ? $item->getUid() : (int)$item;
+                }
+                return implode(',', $uids);
             }
             return $value;
         }
