@@ -89,7 +89,7 @@
                         <f:if condition="{address.phone}"><f:translate key="lbl.telephone">Telephone</f:translate>: {address.phone}<br/></f:if>
                         <f:if condition="{address.fax}"><f:translate key="lbl.fax">Fax</f:translate>: {address.fax}<br/></f:if>
 
-                        <f:if condition="{address.directContact}">
+                        <f:if condition="{address.directContact} && {address.email}">
                             <f:then>
                                 <f:link.email email="{address.email}"/>
                             </f:then>

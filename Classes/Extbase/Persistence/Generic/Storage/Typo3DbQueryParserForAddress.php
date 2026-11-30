@@ -52,7 +52,8 @@ class Typo3DbQueryParserForAddress extends \TYPO3\CMS\Extbase\Persistence\Generi
                 $tableName = $source->getLeft()->getSelectorName();
             }
             if (str_contains($propertyName, 'FIELD')) {
-                $this->queryBuilder->add('orderBy', $propertyName, true);
+                // Doctrine DBAL 4 hat kein add(); FIELD(...) darf nicht gequotet werden, daher der konkrete QueryBuilder
+                $this->queryBuilder->getConcreteQueryBuilder()->addOrderBy($propertyName);
                 continue;
             }
             $columnName = $this->dataMapper->convertPropertyNameToColumnName($propertyName, $className);

@@ -10,6 +10,7 @@ namespace WapplerSystems\Address\ViewHelpers;
  * LICENSE.txt file that was distributed with this source code.
  */
 
+use Psr\Http\Message\ServerRequestInterface;
 use TYPO3\CMS\Backend\Utility\BackendUtility;
 use TYPO3\CMS\Core\Utility\ArrayUtility;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
@@ -182,7 +183,7 @@ class LinkViewHelper extends AbstractTagBasedViewHelper
             }
 
             if (!$detailPid) {
-                $request = $this->renderingContext->getRequest();
+                $request = $this->renderingContext->getAttribute(ServerRequestInterface::class);
                 $detailPid = $request->getAttribute('frontend.page.information')?->getId() ?? 0;
             }
             $configuration['parameter'] = $detailPid;
