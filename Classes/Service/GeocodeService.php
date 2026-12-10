@@ -81,7 +81,7 @@ class GeocodeService implements SingletonInterface
         if (!empty($addWhereClause)) {
             $queryBuilder->andWhere(QueryHelper::stripLogicalOperatorPrefix($addWhereClause));
         }
-        $records = $queryBuilder->execute()->fetchAll();
+        $records = $queryBuilder->executeQuery()->fetchAllAssociative();
         if (\count($records) > 0) {
             foreach ($records as $record) {
                 $country = $record[$countryField];

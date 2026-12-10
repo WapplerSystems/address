@@ -12,6 +12,7 @@ namespace WapplerSystems\Address\Service;
 
 use TYPO3\CMS\Core\Cache\CacheManager;
 use TYPO3\CMS\Core\Cache\Frontend\FrontendInterface;
+use TYPO3\CMS\Core\Database\Connection;
 use TYPO3\CMS\Core\Database\ConnectionPool;
 use TYPO3\CMS\Core\TimeTracker\TimeTracker;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
@@ -117,9 +118,9 @@ class CategoryService
             ->select('title')
             ->from(self::TABLE)
             ->where(
-                $qb->expr()->eq('deleted', $qb->createNamedParameter(0, \PDO::PARAM_INT)),
-                $qb->expr()->eq('sys_language_uid', $qb->createNamedParameter($overlayLanguage, \PDO::PARAM_INT)),
-                $qb->expr()->eq('l10n_parent', $qb->createNamedParameter($uid, \PDO::PARAM_INT)),
+                $qb->expr()->eq('deleted', $qb->createNamedParameter(0, Connection::PARAM_INT)),
+                $qb->expr()->eq('sys_language_uid', $qb->createNamedParameter($overlayLanguage, Connection::PARAM_INT)),
+                $qb->expr()->eq('l10n_parent', $qb->createNamedParameter($uid, Connection::PARAM_INT)),
             )
             ->setMaxResults(1)
             ->executeQuery()
@@ -149,8 +150,8 @@ class CategoryService
             ->select('uid')
             ->from(self::TABLE)
             ->where(
-                $qb->expr()->eq('deleted', $qb->createNamedParameter(0, \PDO::PARAM_INT)),
-                $qb->expr()->in('parent', $qb->createNamedParameter($startingIds, \TYPO3\CMS\Core\Database\Connection::PARAM_INT_ARRAY)),
+                $qb->expr()->eq('deleted', $qb->createNamedParameter(0, Connection::PARAM_INT)),
+                $qb->expr()->in('parent', $qb->createNamedParameter($startingIds, Connection::PARAM_INT_ARRAY)),
             )
             ->executeQuery()
             ->fetchAllAssociative();
@@ -184,8 +185,8 @@ class CategoryService
             ->select('uid', 'parent')
             ->from(self::TABLE)
             ->where(
-                $qb->expr()->eq('uid', $qb->createNamedParameter($id, \PDO::PARAM_INT)),
-                $qb->expr()->eq('deleted', $qb->createNamedParameter(0, \PDO::PARAM_INT)),
+                $qb->expr()->eq('uid', $qb->createNamedParameter($id, Connection::PARAM_INT)),
+                $qb->expr()->eq('deleted', $qb->createNamedParameter(0, Connection::PARAM_INT)),
             )
             ->setMaxResults(1)
             ->executeQuery()
