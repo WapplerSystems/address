@@ -221,11 +221,14 @@ class AddressRepository extends AbstractDemandedRepository
                 foreach ($orderList as $orderItem) {
                     [$orderField, $ascDesc] = GeneralUtility::trimExplode(' ', $orderItem, true);
                     if ($orderField === 'selection') {
-                        $uids = '';
-                        foreach ($demand->getIds() as $id) {
-                            $uids .= ',' . $id;
+                        // ids come from the request (overwriteDemand) - only positive integers may reach the SQL
+                        $uids = array_values(array_unique(array_filter(
+                            array_map('intval', $demand->getIds()),
+                            static fn(int $uid): bool => $uid > 0
+                        )));
+                        if ($uids !== []) {
+                            $orderings['FIELD(uid,' . implode(',', $uids) . ')'] = QueryInterface::ORDER_ASCENDING;
                         }
-                        $orderings['FIELD(uid ' . $uids . ')'] = QueryInterface::ORDER_ASCENDING;
                         continue;
                     }
                     // count == 1 means that no direction is given
