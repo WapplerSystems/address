@@ -451,7 +451,7 @@ class AddressDemand extends AbstractEntity implements DemandInterface
      */
     public function setIds(array $ids): void
     {
-        $this->ids = $ids;
+        $this->ids = array_values(array_filter(array_map('intval', $ids), static fn(int $id): bool => $id > 0));
     }
 
 
