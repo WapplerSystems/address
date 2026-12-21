@@ -44,35 +44,6 @@ class Labels
     }
 
     /**
-     * Get address categories based on the address id
-     *
-     * @param int $addressUid
-     * @param int $catMm
-     * @return string list of categories
-     */
-    protected function getCategories($addressUid, $catMm)
-    {
-        if ($catMm == 0) {
-            return '';
-        }
-
-        $catTitles = [];
-        $res = $GLOBALS['TYPO3_DB']->exec_SELECT_mm_query(
-            'sys_category.title as title',
-            'tx_address_domain_model_address',
-            'sys_category_mm',
-            'sys_category',
-            ' AND tx_address_domain_model_address.uid=' . (int)$addressUid
-        );
-        while ($row = $GLOBALS['TYPO3_DB']->sql_fetch_assoc($res)) {
-            $catTitles[] = $row['title'];
-        }
-        $GLOBALS['TYPO3_DB']->sql_free_result($res);
-
-        return implode(', ', $catTitles);
-    }
-
-    /**
      * Get the first filled field of a record
      *
      * @param string $fieldList comma separated list of fields

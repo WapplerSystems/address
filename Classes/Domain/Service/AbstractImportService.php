@@ -8,6 +8,8 @@ namespace WapplerSystems\Address\Domain\Service;
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  */
+use TYPO3\CMS\Core\Resource\Index\FileIndexRepository;
+use TYPO3\CMS\Core\Utility\GeneralUtility;
 use WapplerSystems\Address\Utility\EmConfiguration;
 
 class AbstractImportService implements \TYPO3\CMS\Core\SingletonInterface
@@ -82,16 +84,7 @@ class AbstractImportService implements \TYPO3\CMS\Core\SingletonInterface
     {
         $file = null;
 
-        /**
-         * As of 6.2 we can use
-         * $files = FileIndexRepository->findByContentHash($hash);
-         * Until then a direct DB query
-         */
-        $files = $GLOBALS['TYPO3_DB']->exec_SELECTgetRows(
-            'storage,identifier',
-            'sys_file',
-            'sha1=' . $GLOBALS['TYPO3_DB']->fullQuoteStr($hash, 'sys_file')
-        );
+        $files = GeneralUtility::makeInstance(FileIndexRepository::class)->findByContentHash((string)$hash);
         if (count($files)) {
             foreach ($files as $fileInfo) {
                 if ($fileInfo['storage'] > 0) {
@@ -134,6 +127,6 @@ class AbstractImportService implements \TYPO3\CMS\Core\SingletonInterface
      */
     protected function getResourceFactory()
     {
-        return \TYPO3\CMS\Core\Resource\ResourceFactory::getInstance();
+        return GeneralUtility::makeInstance(\TYPO3\CMS\Core\Resource\ResourceFactory::class);
     }
 }

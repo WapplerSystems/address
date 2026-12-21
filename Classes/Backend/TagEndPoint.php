@@ -12,6 +12,8 @@ use Exception;
 use WapplerSystems\Address\Utility\EmConfiguration;
 use Psr\Http\Message\ServerRequestInterface;
 use TYPO3\CMS\Backend\Utility\BackendUtility as BackendUtilityCore;
+use TYPO3\CMS\Core\Database\Connection;
+use TYPO3\CMS\Core\Database\ConnectionPool;
 use TYPO3\CMS\Core\DataHandling\DataHandler as DataHandlerCore;
 use TYPO3\CMS\Core\Http\Response;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
@@ -87,14 +89,22 @@ class TagEndPoint
             throw new Exception('error_no-pid-defined');
         }
 
-        $record = $GLOBALS['TYPO3_DB']->exec_SELECTgetSingleRow(
-            '*',
-            self::TAG,
-            'deleted=0 AND pid=' . $pid .
-            ' AND title=' . $GLOBALS['TYPO3_DB']->fullQuoteStr($title, self::TAG)
-        );
-        if (isset($record['uid'])) {
-            $tagUid = $record['uid'];
+        $queryBuilder = GeneralUtility::makeInstance(ConnectionPool::class)->getQueryBuilderForTable(self::TAG);
+        // hidden tags count as existing too, deleted ones do not
+        $queryBuilder->getRestrictions()->removeAll();
+        $record = $queryBuilder
+            ->select('uid')
+            ->from(self::TAG)
+            ->where(
+                $queryBuilder->expr()->eq('deleted', $queryBuilder->createNamedParameter(0, Connection::PARAM_INT)),
+                $queryBuilder->expr()->eq('pid', $queryBuilder->createNamedParameter((int)$pid, Connection::PARAM_INT)),
+                $queryBuilder->expr()->eq('title', $queryBuilder->createNamedParameter((string)$title)),
+            )
+            ->setMaxResults(1)
+            ->executeQuery()
+            ->fetchAssociative();
+        if (is_array($record) && isset($record['uid'])) {
+            $tagUid = (int)$record['uid'];
         } else {
             $tcemainData = [
                 self::TAG => [

@@ -151,6 +151,6 @@ class ImportController extends ActionController
      */
     protected function getResourceFactory()
     {
-        return ResourceFactory::getInstance();
+        return GeneralUtility::makeInstance(ResourceFactory::class);
     }
 }
