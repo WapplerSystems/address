@@ -8,10 +8,6 @@ namespace WapplerSystems\Address\Utility;
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  */
-use TYPO3\CMS\Backend\Tree\View\PageTreeView;
-use TYPO3\CMS\Backend\Utility\BackendUtility;
-use TYPO3\CMS\Core\Imaging\Icon;
-use TYPO3\CMS\Core\Imaging\IconFactory;
 use TYPO3\CMS\Core\Log\LogManager;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
 use TYPO3\CMS\Core\Utility\StringUtility;
@@ -91,54 +87,5 @@ class Page
             }
             $cObj->cObjGetSingle('LOAD_REGISTER', $register);
         }
-    }
-
-    /**
-     * Return a page tree
-     *
-     * @param int $pageUid page to start with
-     * @param int $treeLevel count of levels
-     * @return PageTreeView
-     * @throws \Exception
-     */
-    public static function pageTree($pageUid, $treeLevel)
-    {
-        if (TYPO3_MODE !== 'BE') {
-            throw new \Exception('Page::pageTree does only work in the backend!');
-        }
-
-        $pageUid = (int)$pageUid;
-        if ($pageUid === 0 && !self::getBackendUser()->isAdmin()) {
-            $mounts = self::getBackendUser()->returnWebmounts();
-            $pageUid = array_shift($mounts);
-        }
-
-        /* @var $tree PageTreeView */
-        $tree = GeneralUtility::makeInstance(PageTreeView::class);
-        $tree->init('AND ' . self::getBackendUser()->getPagePermsClause(1));
-
-        $treeStartingRecord = BackendUtility::getRecord('pages', $pageUid);
-        BackendUtility::workspaceOL('pages', $treeStartingRecord);
-
-        $iconFactory = GeneralUtility::makeInstance(IconFactory::class);
-
-        // Creating top icon; the current page
-        $tree->tree[] = [
-            'row' => $treeStartingRecord,
-            'HTML' => is_array($treeStartingRecord) ? $iconFactory->getIconForRecord('pages', $treeStartingRecord, Icon::SIZE_SMALL)->render() : ''
-        ];
-
-        $tree->getTree($pageUid, $treeLevel, '');
-        return $tree;
-    }
-
-    /**
-     * Get backend user
-     *
-     * @return \TYPO3\CMS\Core\Authentication\BackendUserAuthentication
-     */
-    protected static function getBackendUser()
-    {
-        return $GLOBALS['BE_USER'];
     }
 }

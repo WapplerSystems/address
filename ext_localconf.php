@@ -168,6 +168,16 @@ $boot = static function (): void {
     ];
 
 
+    // Used by CategoryService to memoise the sys_category descendant / ancestor walks. Was referenced as
+    // "cache_address_category" (the identifier before TYPO3 10) but never registered, so every CategoryService call
+    // crashed. File backend: needs no database table, so a patch update works without a database compare.
+    if (!is_array($GLOBALS['TYPO3_CONF_VARS']['SYS']['caching']['cacheConfigurations']['address_category'] ?? null)) {
+        $GLOBALS['TYPO3_CONF_VARS']['SYS']['caching']['cacheConfigurations']['address_category'] = [
+            'frontend' => VariableFrontend::class,
+            'backend' => FileBackend::class,
+        ];
+    }
+
     if (!is_array($GLOBALS['TYPO3_CONF_VARS']['SYS']['caching']['cacheConfigurations']['address_geocoding'] ?? null)) {
         $GLOBALS['TYPO3_CONF_VARS']['SYS']['caching']['cacheConfigurations']['address_geocoding'] = [
             'frontend' => VariableFrontend::class,
