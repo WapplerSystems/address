@@ -79,6 +79,8 @@ class GeocodeService implements SingletonInterface
             )
             ->setMaxResults(500);
         if (!empty($addWhereClause)) {
+            // raw SQL by design: only PHP callers pass it (the geocode command passes none), never request data
+            // nosemgrep: typo3-raw-sql-from-input
             $queryBuilder->andWhere(QueryHelper::stripLogicalOperatorPrefix($addWhereClause));
         }
         $records = $queryBuilder->executeQuery()->fetchAllAssociative();

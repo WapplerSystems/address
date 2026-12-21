@@ -1,0 +1,547 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Comparison operation "\>" between int\<1, max\> and 0 is always true\.$#'
+			identifier: greater.alwaysTrue
+			count: 1
+			path: ../../Classes/Backend/EventListener/PageContentPreviewRenderingEventListener.php
+
+		-
+			message: '#^Parameter \#4 \$context of static method TYPO3\\CMS\\Backend\\Utility\\BackendUtility\:\:wrapClickMenuOnIcon\(\) expects string, true given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../../Classes/Backend/EventListener/PageContentPreviewRenderingEventListener.php
+
+		-
+			message: '#^Static method TYPO3\\CMS\\Backend\\Utility\\BackendUtility\:\:wrapClickMenuOnIcon\(\) invoked with 6 parameters, 2\-5 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: ../../Classes/Backend/EventListener/PageContentPreviewRenderingEventListener.php
+
+		-
+			message: '#^Strict comparison using \!\=\= between non\-falsy\-string and '''' will always evaluate to true\.$#'
+			identifier: notIdentical.alwaysTrue
+			count: 1
+			path: ../../Classes/Backend/Form/Element/MapElement.php
+
+		-
+			message: '#^Call to an undefined method WapplerSystems\\Address\\Utility\\EmConfiguration\:\:getCategoryRestriction\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: ../../Classes/Backend/FormDataProvider/AddressFlexFormManipulation.php
+
+		-
+			message: '#^Property WapplerSystems\\Address\\Backend\\FormDataProvider\\AddressFlexFormManipulation\:\:\$configuration \(WapplerSystems\\Address\\Utility\\EmConfiguration\) does not accept WapplerSystems\\Address\\Domain\\Model\\Dto\\EmConfiguration\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ../../Classes/Backend/FormDataProvider/AddressFlexFormManipulation.php
+
+		-
+			message: '#^Property WapplerSystems\\Address\\Backend\\FormDataProvider\\AddressRowInitializeNew\:\:\$emConfiguration \(WapplerSystems\\Address\\Utility\\EmConfiguration\) does not accept WapplerSystems\\Address\\Domain\\Model\\Dto\\EmConfiguration\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ../../Classes/Backend/FormDataProvider/AddressRowInitializeNew.php
+
+		-
+			message: '#^Call to method render\(\) on an unknown class TYPO3\\CMS\\Fluid\\View\\StandaloneView\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Controller/AddressBaseController.php
+
+		-
+			message: '#^Call to method setTemplatePathAndFilename\(\) on an unknown class TYPO3\\CMS\\Fluid\\View\\StandaloneView\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Controller/AddressBaseController.php
+
+		-
+			message: '#^Class TYPO3\\CMS\\Fluid\\View\\StandaloneView not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Controller/AddressBaseController.php
+
+		-
+			message: '#^Class GeorgRinger\\News\\Pagination\\QueryResultPaginator not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Controller/AddressController.php
+
+		-
+			message: '#^PHPDoc tag @return with type void is incompatible with native type Psr\\Http\\Message\\ResponseInterface\.$#'
+			identifier: return.phpDocType
+			count: 1
+			path: ../../Classes/Controller/AddressController.php
+
+		-
+			message: '#^Strict comparison using \!\=\= between array and null will always evaluate to true\.$#'
+			identifier: notIdentical.alwaysTrue
+			count: 2
+			path: ../../Classes/Controller/AddressController.php
+
+		-
+			message: '#^Call to function is_array\(\) with array will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: ../../Classes/Domain/Model/Address.php
+
+		-
+			message: '#^Method WapplerSystems\\Address\\Domain\\Model\\Address\:\:getRelatedFiles\(\) should return TYPO3\\CMS\\Extbase\\Persistence\\ObjectStorage\<WapplerSystems\\Address\\Domain\\Model\\FileReference\>\|null but returns TYPO3\\CMS\\Extbase\\Persistence\\ObjectStorage\<TYPO3\\CMS\\Extbase\\Domain\\Model\\FileReference\>\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: ../../Classes/Domain/Model/Address.php
+
+		-
+			message: '#^PHPDoc tag @var has invalid value \(\$mediaItem FileReference\)\: Unexpected token "\$mediaItem", expected type at offset 9 on line 1$#'
+			identifier: phpDoc.parseError
+			count: 2
+			path: ../../Classes/Domain/Model/Address.php
+
+		-
+			message: '#^Parameter \#1 \$object of method TYPO3\\CMS\\Extbase\\Persistence\\ObjectStorage\<WapplerSystems\\Address\\Domain\\Model\\FileReference\>\:\:attach\(\) expects WapplerSystems\\Address\\Domain\\Model\\FileReference, TYPO3\\CMS\\Extbase\\Domain\\Model\\FileReference given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../../Classes/Domain/Model/Address.php
+
+		-
+			message: '#^Property WapplerSystems\\Address\\Domain\\Model\\Address\:\:\$hidden \(bool\) does not accept int\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ../../Classes/Domain/Model/Address.php
+
+		-
+			message: '#^Property WapplerSystems\\Address\\Domain\\Model\\Address\:\:\$type \(string\) does not accept int\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ../../Classes/Domain/Model/Address.php
+
+		-
+			message: '#^Call to an undefined method WapplerSystems\\Address\\Domain\\Model\\DemandInterface\:\:getLimit\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: ../../Classes/Domain/Repository/AbstractDemandedRepository.php
+
+		-
+			message: '#^Call to an undefined method WapplerSystems\\Address\\Domain\\Model\\DemandInterface\:\:getOffset\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: ../../Classes/Domain/Repository/AbstractDemandedRepository.php
+
+		-
+			message: '#^Parameter \#1 \$orderings of method TYPO3\\CMS\\Extbase\\Persistence\\QueryInterface\<TYPO3\\CMS\\Extbase\\DomainObject\\DomainObjectInterface\>\:\:setOrderings\(\) expects array\<string, string\>, array\<TYPO3\\CMS\\Extbase\\Persistence\\Generic\\Qom\\ConstraintInterface\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../../Classes/Domain/Repository/AbstractDemandedRepository.php
+
+		-
+			message: '#^If condition is always true\.$#'
+			identifier: if.alwaysTrue
+			count: 2
+			path: ../../Classes/Domain/Repository/AddressRepository.php
+
+		-
+			message: '#^Method WapplerSystems\\Address\\Domain\\Repository\\AddressRepository\:\:createOrderingsFromDemand\(\) should return array\<TYPO3\\CMS\\Extbase\\Persistence\\Generic\\Qom\\ConstraintInterface\> but returns array\<string, string\>\.$#'
+			identifier: return.type
+			count: 1
+			path: ../../Classes/Domain/Repository/AddressRepository.php
+
+		-
+			message: '#^Method WapplerSystems\\Address\\Domain\\Repository\\AddressRepository\:\:findByUid\(\) should return WapplerSystems\\Address\\Domain\\Model\\Address\|null but returns TYPO3\\CMS\\Extbase\\DomainObject\\DomainObjectInterface\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: ../../Classes/Domain/Repository/AddressRepository.php
+
+		-
+			message: '#^Method WapplerSystems\\Address\\Domain\\Repository\\AddressRepository\:\:findOneByImportSourceAndImportId\(\) should return WapplerSystems\\Address\\Domain\\Model\\Address\|null but returns TYPO3\\CMS\\Extbase\\DomainObject\\DomainObjectInterface\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: ../../Classes/Domain/Repository/AddressRepository.php
+
+		-
+			message: '#^Method WapplerSystems\\Address\\Domain\\Repository\\AddressRepository\:\:findOneByImportSourceAndImportId\(\) should return WapplerSystems\\Address\\Domain\\Model\\Address\|null but returns array\<string, mixed\>\|TYPO3\\CMS\\Extbase\\DomainObject\\DomainObjectInterface\.$#'
+			identifier: return.type
+			count: 1
+			path: ../../Classes/Domain/Repository/AddressRepository.php
+
+		-
+			message: '#^Method WapplerSystems\\Address\\Domain\\Repository\\CategoryRepository\:\:findChildren\(\) should return TYPO3\\CMS\\Extbase\\Persistence\\QueryInterface but returns TYPO3\\CMS\\Extbase\\Persistence\\QueryResultInterface\<int, TYPO3\\CMS\\Extbase\\DomainObject\\DomainObjectInterface\>\.$#'
+			identifier: return.type
+			count: 1
+			path: ../../Classes/Domain/Repository/CategoryRepository.php
+
+		-
+			message: '#^Method WapplerSystems\\Address\\Domain\\Repository\\CategoryRepository\:\:findOneByImportSourceAndImportId\(\) should return array\|WapplerSystems\\Address\\Domain\\Model\\Category but returns TYPO3\\CMS\\Extbase\\DomainObject\\DomainObjectInterface\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: ../../Classes/Domain/Repository/CategoryRepository.php
+
+		-
+			message: '#^Ternary operator condition is always true\.$#'
+			identifier: ternary.alwaysTrue
+			count: 1
+			path: ../../Classes/Domain/Repository/CategoryRepository.php
+
+		-
+			message: '#^Variable \$idList in empty\(\) always exists and is not falsy\.$#'
+			identifier: empty.variable
+			count: 1
+			path: ../../Classes/Domain/Repository/CategoryRepository.php
+
+		-
+			message: '#^Call to an undefined method WapplerSystems\\Address\\Domain\\Model\\DemandInterface\:\:getStoragePage\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: ../../Classes/Domain/Repository/TagRepository.php
+
+		-
+			message: '#^Call to an undefined method WapplerSystems\\Address\\Domain\\Model\\DemandInterface\:\:getTags\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: ../../Classes/Domain/Repository/TagRepository.php
+
+		-
+			message: '#^Call to function is_null\(\) with TYPO3\\CMS\\Extbase\\Persistence\\Generic\\Qom\\ComparisonInterface will always evaluate to false\.$#'
+			identifier: function.impossibleType
+			count: 1
+			path: ../../Classes/Domain/Repository/TagRepository.php
+
+		-
+			message: '#^Method WapplerSystems\\Address\\Domain\\Repository\\TagRepository\:\:createOrderingsFromDemand\(\) should return array\<TYPO3\\CMS\\Extbase\\Persistence\\Generic\\Qom\\ConstraintInterface\> but returns array\<string, string\>\.$#'
+			identifier: return.type
+			count: 1
+			path: ../../Classes/Domain/Repository/TagRepository.php
+
+		-
+			message: '#^Method WapplerSystems\\Address\\Event\\AddressCheckPidOfAddressRecordFailedInDetailActionEvent\:\:getRequest\(\) should return TYPO3\\CMS\\Extbase\\Mvc\\Request but returns TYPO3\\CMS\\Extbase\\Mvc\\RequestInterface\.$#'
+			identifier: return.type
+			count: 1
+			path: ../../Classes/Event/AddressCheckPidOfAddressRecordFailedInDetailActionEvent.php
+
+		-
+			message: '#^Method WapplerSystems\\Address\\Event\\AddressListSelectedActionEvent\:\:getRequest\(\) should return TYPO3\\CMS\\Extbase\\Mvc\\Request but returns TYPO3\\CMS\\Extbase\\Mvc\\RequestInterface\.$#'
+			identifier: return.type
+			count: 1
+			path: ../../Classes/Event/AddressListSelectedActionEvent.php
+
+		-
+			message: '#^Method WapplerSystems\\Address\\Event\\CategoryImportPostHydrateEvent\:\:getCategoryImportService\(\) has invalid return type WapplerSystems\\Address\\Domain\\Service\\CategoryImportService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Event/CategoryImportPostHydrateEvent.php
+
+		-
+			message: '#^Parameter \$categoryImportService of method WapplerSystems\\Address\\Event\\CategoryImportPostHydrateEvent\:\:__construct\(\) has invalid type WapplerSystems\\Address\\Domain\\Service\\CategoryImportService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Event/CategoryImportPostHydrateEvent.php
+
+		-
+			message: '#^Parameter \$categoryImportService of method WapplerSystems\\Address\\Event\\CategoryImportPostHydrateEvent\:\:setCategoryImportService\(\) has invalid type WapplerSystems\\Address\\Domain\\Service\\CategoryImportService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Event/CategoryImportPostHydrateEvent.php
+
+		-
+			message: '#^Property WapplerSystems\\Address\\Event\\CategoryImportPostHydrateEvent\:\:\$categoryImportService has unknown class WapplerSystems\\Address\\Domain\\Service\\CategoryImportService as its type\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Event/CategoryImportPostHydrateEvent.php
+
+		-
+			message: '#^Call to an undefined method WapplerSystems\\Address\\Domain\\Model\\Dto\\EmConfiguration\:\:isAdvancedMediaPreview\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: ../../Classes/Event/Listener/ModifyFileReferenceControlsEventListener.php
+
+		-
+			message: '#^Instanceof between \*NEVER\* and TYPO3\\CMS\\Extbase\\Persistence\\Generic\\Qom\\JoinInterface will always evaluate to false\.$#'
+			identifier: instanceof.alwaysFalse
+			count: 1
+			path: ../../Classes/Extbase/Persistence/Generic/Storage/Typo3DbQueryParserForAddress.php
+
+		-
+			message: '#^Instanceof between TYPO3\\CMS\\Extbase\\Persistence\\Generic\\Qom\\Selector and TYPO3\\CMS\\Extbase\\Persistence\\Generic\\Qom\\SelectorInterface will always evaluate to true\.$#'
+			identifier: instanceof.alwaysTrue
+			count: 1
+			path: ../../Classes/Extbase/Persistence/Generic/Storage/Typo3DbQueryParserForAddress.php
+
+		-
+			message: '#^Call to function is_array\(\) with list\<array\{uid\: int, title\: string\}\> will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: ../../Classes/Hooks/DataHandler.php
+
+		-
+			message: '#^Call to function is_int\(\) with int will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 2
+			path: ../../Classes/Hooks/DataHandler.php
+
+		-
+			message: '#^Call to function is_array\(\) with array will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: ../../Classes/Hooks/ItemsProcFunc.php
+
+		-
+			message: '#^Expression on left side of \?\? is not nullable\.$#'
+			identifier: nullCoalesce.expr
+			count: 1
+			path: ../../Classes/Hooks/ItemsProcFunc.php
+
+		-
+			message: '#^Call to an undefined method TYPO3\\CMS\\Core\\SingletonInterface\:\:import\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: ../../Classes/Jobs/AbstractImportJob.php
+
+		-
+			message: '#^Method WapplerSystems\\Address\\Service\\Import\\DataProviderServiceInterface\:\:getImportData\(\) invoked with 2 parameters, 0 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: ../../Classes/Jobs/AbstractImportJob.php
+
+		-
+			message: '#^Parameter \#1 \$coordinate of static method WapplerSystems\\Address\\Map\\LatLng\:\:isValidPoint\(\) expects string, float given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../../Classes/Map/LatLng.php
+
+		-
+			message: '#^Property WapplerSystems\\Address\\Pagination\\SortedArrayPaginator\:\:\$paginatedItems \(array\) does not accept ArrayObject\<\(int\|string\), mixed\>\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ../../Classes/Pagination/SortedArrayPaginator.php
+
+		-
+			message: '#^Call to an undefined method TYPO3\\CMS\\Core\\Site\\Entity\\SiteInterface\:\:getAllLanguages\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: ../../Classes/Seo/AddressAvailability.php
+
+		-
+			message: '#^Variable \$pageArguments in isset\(\) always exists and is not nullable\.$#'
+			identifier: isset.variable
+			count: 1
+			path: ../../Classes/Seo/AddressAvailability.php
+
+		-
+			message: '#^Constant WapplerSystems\\Address\\Seo\\AddressTitleProvider\:\:DEFAULT_GLUE is unused\.$#'
+			identifier: classConstant.unused
+			count: 1
+			path: ../../Classes/Seo/AddressTitleProvider.php
+
+		-
+			message: '#^Call to an undefined method TYPO3\\CMS\\Frontend\\ContentObject\\ContentObjectRenderer\:\:getTreeList\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: ../../Classes/Seo/AddressXmlSitemapDataProvider.php
+
+		-
+			message: '#^Method WapplerSystems\\Address\\Service\\SlugService\:\:getUniqueCountStatement\(\) invoked with 3 parameters, 2 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: ../../Classes/Service/SlugService.php
+
+		-
+			message: '#^Parameter \#2 \$slug of method WapplerSystems\\Address\\Service\\SlugService\:\:getUniqueCountStatement\(\) expects string, int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../../Classes/Service/SlugService.php
+
+		-
+			message: '#^Cannot access offset ''plugin'' on TYPO3\\CMS\\Core\\TypoScript\\AST\\Node\\RootNode\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../../Classes/Service/TypoScriptService.php
+
+		-
+			message: '#^Strict comparison using \!\=\= between TYPO3\\CMS\\Core\\TypoScript\\AST\\Node\\RootNode and null will always evaluate to true\.$#'
+			identifier: notIdentical.alwaysTrue
+			count: 1
+			path: ../../Classes/Service/TypoScriptService.php
+
+		-
+			message: '#^Strict comparison using \=\=\= between TYPO3\\CMS\\Core\\TypoScript\\AST\\Node\\RootNode and null will always evaluate to false\.$#'
+			identifier: identical.alwaysFalse
+			count: 1
+			path: ../../Classes/Service/TypoScriptService.php
+
+		-
+			message: '#^Offset ''code'' on non\-empty\-array on left side of \?\? always exists and is not nullable\.$#'
+			identifier: nullCoalesce.offset
+			count: 1
+			path: ../../Classes/Utility/ClassCacheManager.php
+
+		-
+			message: '#^Property WapplerSystems\\Address\\Utility\\ClassCacheManager\:\:\$classCache \(TYPO3\\CMS\\Core\\Cache\\Frontend\\PhpFrontend\) does not accept TYPO3\\CMS\\Core\\Cache\\Frontend\\FrontendInterface\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ../../Classes/Utility/ClassCacheManager.php
+
+		-
+			message: '#^Parameter \#1 \$callback of function spl_autoload_register expects \(callable\(string\)\: void\)\|null, array\{WapplerSystems\\Address\\Utility\\ClassLoader, ''loadClass''\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../../Classes/Utility/ClassLoader.php
+
+		-
+			message: '#^Parameter \#3 \$removeEmptyValues of static method TYPO3\\CMS\\Core\\Utility\\GeneralUtility\:\:trimExplode\(\) expects bool, int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../../Classes/Utility/ClassLoader.php
+
+		-
+			message: '#^Property WapplerSystems\\Address\\Utility\\ClassLoader\:\:\$classCache \(TYPO3\\CMS\\Core\\Cache\\Frontend\\PhpFrontend\) does not accept TYPO3\\CMS\\Core\\Cache\\Frontend\\FrontendInterface\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ../../Classes/Utility/ClassLoader.php
+
+		-
+			message: '#^Parameter \#1 \$string of function htmlspecialchars expects string, int given\.$#'
+			identifier: argument.type
+			count: 2
+			path: ../../Classes/Utility/ConstraintHelper.php
+
+		-
+			message: '#^Access to property \$setup on an unknown class TYPO3\\CMS\\Core\\TypoScript\\ExtendedTemplateService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Utility/LocationUtility.php
+
+		-
+			message: '#^Access to property \$tt_track on an unknown class TYPO3\\CMS\\Core\\TypoScript\\ExtendedTemplateService\.$#'
+			identifier: class.notFound
+			count: 2
+			path: ../../Classes/Utility/LocationUtility.php
+
+		-
+			message: '#^Call to method generateConfig\(\) on an unknown class TYPO3\\CMS\\Core\\TypoScript\\ExtendedTemplateService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Utility/LocationUtility.php
+
+		-
+			message: '#^Call to method getRootLine\(\) on an unknown class TYPO3\\CMS\\Frontend\\Page\\PageRepository\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Utility/LocationUtility.php
+
+		-
+			message: '#^Call to method init\(\) on an unknown class TYPO3\\CMS\\Core\\TypoScript\\ExtendedTemplateService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Utility/LocationUtility.php
+
+		-
+			message: '#^Call to method runThroughTemplates\(\) on an unknown class TYPO3\\CMS\\Core\\TypoScript\\ExtendedTemplateService\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Utility/LocationUtility.php
+
+		-
+			message: '#^Class TYPO3\\CMS\\Core\\TypoScript\\ExtendedTemplateService not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Utility/LocationUtility.php
+
+		-
+			message: '#^Class TYPO3\\CMS\\Frontend\\Page\\PageRepository not found\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Utility/LocationUtility.php
+
+		-
+			message: '#^Constant TYPO3_version not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: ../../Classes/Utility/LocationUtility.php
+
+		-
+			message: '#^Parameter \$pObj of method WapplerSystems\\Address\\Utility\\LocationUtility\:\:render\(\) has invalid type TYPO3\\CMS\\Backend\\Form\\FormEngine\.$#'
+			identifier: class.notFound
+			count: 1
+			path: ../../Classes/Utility/LocationUtility.php
+
+		-
+			message: '#^Variable \$pidList on left side of \?\? always exists and is not nullable\.$#'
+			identifier: nullCoalesce.variable
+			count: 1
+			path: ../../Classes/Utility/Page.php
+
+		-
+			message: '#^Call to function is_string\(\) with array\|null will always evaluate to false\.$#'
+			identifier: function.impossibleType
+			count: 1
+			path: ../../Classes/Utility/TypoScript.php
+
+		-
+			message: '#^Strict comparison using \=\=\= between int\<1, max\> and 0 will always evaluate to false\.$#'
+			identifier: identical.alwaysFalse
+			count: 1
+			path: ../../Classes/Utility/TypoScript.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$arguments$#'
+			identifier: parameter.notFound
+			count: 1
+			path: ../../Classes/ViewHelpers/ExcludeDisplayedAddressViewHelper.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$renderChildrenClosure$#'
+			identifier: parameter.notFound
+			count: 1
+			path: ../../Classes/ViewHelpers/ExcludeDisplayedAddressViewHelper.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$renderingContext$#'
+			identifier: parameter.notFound
+			count: 1
+			path: ../../Classes/ViewHelpers/ExcludeDisplayedAddressViewHelper.php
+
+		-
+			message: '#^Call to function is_null\(\) with WapplerSystems\\Address\\Domain\\Model\\Address will always evaluate to false\.$#'
+			identifier: function.impossibleType
+			count: 1
+			path: ../../Classes/ViewHelpers/LinkViewHelper.php
+
+		-
+			message: '#^If condition is always true\.$#'
+			identifier: if.alwaysTrue
+			count: 1
+			path: ../../Classes/ViewHelpers/LinkViewHelper.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$content$#'
+			identifier: parameter.notFound
+			count: 1
+			path: ../../Classes/ViewHelpers/LinkViewHelper.php
+
+		-
+			message: '#^PHPDoc tag @var has invalid value \(\$cObj ContentObjectRenderer\)\: Unexpected token "\$cObj", expected type at offset 9 on line 1$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: ../../Classes/ViewHelpers/LinkViewHelper.php
+
+		-
+			message: '#^PHPDoc tag @return with type mixed is not subtype of native type string\.$#'
+			identifier: return.phpDocType
+			count: 1
+			path: ../../Classes/ViewHelpers/RemoveMediaTagsViewHelper.php
+
+		-
+			message: '#^Match arm comparison between int and TYPO3\\CMS\\Core\\Resource\\FileType\:\:AUDIO is always false\.$#'
+			identifier: match.alwaysFalse
+			count: 1
+			path: ../../Classes/ViewHelpers/RenderMediaViewHelper.php
+
+		-
+			message: '#^Match arm comparison between int and TYPO3\\CMS\\Core\\Resource\\FileType\:\:VIDEO is always false\.$#'
+			identifier: match.alwaysFalse
+			count: 1
+			path: ../../Classes/ViewHelpers/RenderMediaViewHelper.php
+
+		-
+			message: '#^Strict comparison using \!\=\= between '''' and '''' will always evaluate to false\.$#'
+			identifier: notIdentical.alwaysFalse
+			count: 1
+			path: ../../Classes/ViewHelpers/RenderMediaViewHelper.php

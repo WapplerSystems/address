@@ -371,8 +371,9 @@ class AddressRepository extends AbstractDemandedRepository
             $connection = $connectionPool->getConnectionForTable('tx_address_domain_model_address');
 
             $earthRadius = 6368;
-            $lon = $longitude / 180 * M_PI;
-            $lat = $latitude / 180 * M_PI;
+            $lon = (float)$longitude / 180 * M_PI;
+            $lat = (float)$latitude / 180 * M_PI;
+            $searchDistance = (int)$searchDistance;
 
             $sql = 'SELECT uid, (
 			' . $earthRadius . ' * SQRT(2*(1-cos(RADIANS(latitude)) *

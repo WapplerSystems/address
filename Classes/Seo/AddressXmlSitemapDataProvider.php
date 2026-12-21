@@ -90,7 +90,7 @@ class AddressXmlSitemapDataProvider extends AbstractXmlSitemapDataProvider
                 $pids = array_merge($pids, $newList);
             }
 
-            $constraints[] = $queryBuilder->expr()->in('pid', $pids);
+            $constraints[] = $queryBuilder->expr()->in('pid', array_map('intval', $pids));
         }
 
         if ($forGoogleAddress) {

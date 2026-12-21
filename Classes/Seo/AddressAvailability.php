@@ -111,6 +111,8 @@ class AddressAvailability
         $row = $queryBuilder
             ->select('uid', 'l10n_parent', 'sys_language_uid')
             ->from('tx_address_domain_model_address')
+            // every predicate in $where binds its values with createNamedParameter()
+            // nosemgrep: typo3-raw-sql-from-input
             ->where(...$where)
             ->executeQuery()->fetchAssociative();
 

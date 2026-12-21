@@ -2,7 +2,12 @@
     "name": "wapplersystems/address",
     "type": "typo3-cms-extension",
     "description": "Address extension. Code is based on news extension from Georg Ringer.",
-    "keywords": ["TYPO3", "extension", "address", "addresses"],
+    "keywords": [
+        "TYPO3",
+        "extension",
+        "address",
+        "addresses"
+    ],
     "homepage": "https://github.com/WapplerSystems/address",
     "license": "GPL-2.0-or-later",
     "authors": [
@@ -23,7 +28,15 @@
         "wapplersystems/tag": "^14.0"
     },
     "require-dev": {
-        "phpunit/phpunit": "^11.5.50"
+        "phpunit/phpunit": "^11.5.50",
+        "wapplersystems/typo3-security": "dev-main",
+        "typo3/cms-backend": "^14.0",
+        "typo3/cms-frontend": "^14.0",
+        "typo3/cms-extbase": "^14.0",
+        "typo3/cms-fluid": "^14.0",
+        "typo3/cms-install": "^14.0",
+        "typo3/cms-form": "^14.0",
+        "typo3/cms-seo": "^14.0"
     },
     "autoload": {
         "psr-4": {
@@ -37,7 +50,30 @@
     },
     "extra": {
         "typo3/cms": {
-            "extension-key": "address"
+            "extension-key": "address",
+            "web-dir": ".Build/public"
         }
+    },
+    "config": {
+        "vendor-dir": ".Build/vendor",
+        "bin-dir": ".Build/bin",
+        "allow-plugins": {
+            "phpstan/extension-installer": true,
+            "typo3/class-alias-loader": true,
+            "typo3/cms-composer-installers": true
+        }
+    },
+    "repositories": [
+        {
+            "name": "typo3-security",
+            "type": "vcs",
+            "url": "https://github.com/WapplerSystems/typo3-security"
+        }
+    ],
+    "scripts": {
+        "security": "typo3-security"
+    },
+    "scripts-descriptions": {
+        "security": "Security checks (wapplersystems/typo3-security): composer audit, Psalm taint analysis, PHPStan, Semgrep"
     }
 }

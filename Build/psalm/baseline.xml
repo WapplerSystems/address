@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files psalm-version="7.46.0@69850554cd4efebc0a06623f867636578b9e2982">
+  <file src="Classes/Controller/AddressBaseController.php">
+    <UndefinedClass>
+      <code><![CDATA[StandaloneView]]></code>
+    </UndefinedClass>
+  </file>
+  <file src="Classes/Controller/AddressController.php">
+    <UndefinedClass>
+      <code><![CDATA[\GeorgRinger\News\Pagination\QueryResultPaginator]]></code>
+    </UndefinedClass>
+  </file>
+  <file src="Classes/Event/CategoryImportPostHydrateEvent.php">
+    <UnanalyzedCode>
+      <code><![CDATA[$this->categoryImportService = $categoryImportService;]]></code>
+      <code><![CDATA[$this->categoryImportService = $categoryImportService;]]></code>
+    </UnanalyzedCode>
+    <UndefinedClass>
+      <code><![CDATA[CategoryImportService]]></code>
+      <code><![CDATA[CategoryImportService]]></code>
+      <code><![CDATA[CategoryImportService]]></code>
+      <code><![CDATA[CategoryImportService]]></code>
+    </UndefinedClass>
+  </file>
+  <file src="Classes/Extbase/Persistence/Generic/Storage/Typo3DbQueryParserForAddress.php">
+    <NoValue>
+      <code><![CDATA[$tableName]]></code>
+    </NoValue>
+  </file>
+  <file src="Classes/Utility/LocationUtility.php">
+    <UnanalyzedCode>
+      <code><![CDATA[$version = VersionNumberUtility::convertVersionNumberToInteger(TYPO3_version);]]></code>
+    </UnanalyzedCode>
+    <UndefinedClass>
+      <code><![CDATA[ExtendedTemplateService]]></code>
+      <code><![CDATA[PageRepository]]></code>
+    </UndefinedClass>
+    <UndefinedDocblockClass>
+      <code><![CDATA[\TYPO3\CMS\Backend\Form\FormEngine]]></code>
+    </UndefinedDocblockClass>
+  </file>
+  <file src="Classes/Utility/TypoScript.php">
+    <NoValue>
+      <code><![CDATA[$foundInCurrentTs]]></code>
+    </NoValue>
+  </file>
+</files>
