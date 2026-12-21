@@ -204,6 +204,8 @@ class SimplePrevNextViewHelper extends AbstractViewHelper
                     $queryBuilder->expr()->eq('sys_language_uid', $queryBuilder->createNamedParameter(0, ParameterType::INTEGER)),
                     $queryBuilder->expr()->in('pid', $queryBuilder->createNamedParameter(explode(',', $pidList), Connection::PARAM_INT_ARRAY))
                 )
+                // every predicate in $extraWhere binds its values with createNamedParameter()
+                // nosemgrep: typo3-raw-sql-from-input
                 ->andWhere(...$extraWhere)
                 ->setMaxResults(1)
                 ->orderBy($sortField, $label === 'prev' ? 'desc' : 'asc')

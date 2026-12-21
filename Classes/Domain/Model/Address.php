@@ -23,8 +23,8 @@ use TYPO3\CMS\Extbase\Persistence\ObjectStorage;
 class Address extends AbstractEntity
 {
 
-    public const int TYPE_PERSON = 1;
-    public const int TYPE_COMPANY = 2;
+    public const TYPE_PERSON = 1;
+    public const TYPE_COMPANY = 2;
 
     /**
      * @var bool
