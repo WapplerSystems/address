@@ -12,6 +12,7 @@ declare(strict_types=1);
 namespace WapplerSystems\Address\Extbase\Persistence\Generic\Storage;
 
 use TYPO3\CMS\Extbase\Persistence\Generic\Exception\UnsupportedOrderException;
+use TYPO3\CMS\Core\Utility\GeneralUtility;
 use TYPO3\CMS\Extbase\Persistence\Generic\Qom\JoinInterface;
 use TYPO3\CMS\Extbase\Persistence\Generic\Qom\SelectorInterface;
 use TYPO3\CMS\Extbase\Persistence\Generic\Qom\SourceInterface;
@@ -45,7 +46,14 @@ class Typo3DbQueryParserForAddress extends \TYPO3\CMS\Extbase\Persistence\Generi
                 $tableName = $source->getLeft()->getSelectorName();
             }
             if (str_contains($propertyName, 'FIELD')) {
-                $this->queryBuilder->add('orderBy', $propertyName, true);
+                // Only the selection ordering built by AddressRepository is accepted, never raw SQL
+                if (preg_match('/^FIELD\(uid\s*((?:,\s*\d+)+)\)$/', $propertyName, $matches) === 1) {
+                    $uids = array_map('intval', GeneralUtility::intExplode(',', ltrim($matches[1], ', '), true));
+                    if ($uids !== []) {
+                        // FIELD(...) must not be quoted, hence the concrete QueryBuilder (DBAL 4 has no add())
+                        $this->queryBuilder->getConcreteQueryBuilder()->addOrderBy('FIELD(uid,' . implode(',', $uids) . ')');
+                    }
+                }
                 continue;
             }
             $columnName = $this->dataMapper->convertPropertyNameToColumnName($propertyName, $className);
