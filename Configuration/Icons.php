@@ -71,6 +71,28 @@ return [
         'provider' => SvgIconProvider::class,
         'source' => 'EXT:address/Resources/Public/Icons/address_domain_model_content_facebook.svg',
     ],
+    'ext-address-contact-type-blog' => [
+        'provider' => SvgIconProvider::class,
+        'source' => 'EXT:address/Resources/Public/Icons/address_domain_model_content_blog.svg',
+    ],
+    'ext-address-contact-type-mastodon' => [
+        'provider' => SvgIconProvider::class,
+        'source' => 'EXT:address/Resources/Public/Icons/address_domain_model_content_mastodon.svg',
+    ],
+    'ext-address-contact-type-youtube' => [
+        'provider' => SvgIconProvider::class,
+        'source' => 'EXT:address/Resources/Public/Icons/address_domain_model_content_youtube.svg',
+    ],
+    // Table icon for tx_address_domain_model_contact (permission lists, record
+    // list headers) and fallback for contact types without an icon of their own.
+    'ext-address-contact-type-default' => [
+        'provider' => SvgIconProvider::class,
+        'source' => 'EXT:address/Resources/Public/Icons/address_domain_model_content_unknown.svg',
+    ],
+    'ext-address-link' => [
+        'provider' => SvgIconProvider::class,
+        'source' => 'EXT:address/Resources/Public/Icons/address_domain_model_link.svg',
+    ],
     'ext-address-plugin-list-and-detail' => [
         'provider' => SvgIconProvider::class,
         'source' => 'EXT:address/Resources/Public/Icons/plugin-list-and-detail.svg',
