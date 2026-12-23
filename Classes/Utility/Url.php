@@ -9,7 +9,8 @@ namespace WapplerSystems\Address\Utility;
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  */
-use TYPO3\CMS\Core\Utility\GeneralUtility;
+use Psr\Http\Message\ServerRequestInterface;
+use TYPO3\CMS\Core\Http\NormalizedParams;
 
 /**
  * Url Utility class
@@ -22,14 +23,31 @@ class Url
      * Prepend current url if url is relative
      *
      * @param string $url given url
+     * @param ServerRequestInterface|null $request current request, falls back to $GLOBALS['TYPO3_REQUEST']
      * @return string
      */
-    public static function prependDomain($url)
+    public static function prependDomain($url, ?ServerRequestInterface $request = null)
     {
-        if (!str_starts_with($url, GeneralUtility::getIndpEnv('TYPO3_SITE_URL'))) {
-            $url = GeneralUtility::getIndpEnv('TYPO3_SITE_URL') . $url;
+        $siteUrl = self::getNormalizedParams($request)->getSiteUrl();
+        if (!str_starts_with($url, $siteUrl)) {
+            $url = $siteUrl . $url;
         }
 
         return $url;
+    }
+
+    /**
+     * Replacement for GeneralUtility::getIndpEnv() (deprecated since TYPO3 v14.3):
+     * NormalizedParams of the given or current request; outside of a request
+     * (CLI) they are built from the server params, like getIndpEnv() did.
+     */
+    public static function getNormalizedParams(?ServerRequestInterface $request = null): NormalizedParams
+    {
+        $request ??= $GLOBALS['TYPO3_REQUEST'] ?? null;
+        $normalizedParams = $request instanceof ServerRequestInterface ? $request->getAttribute('normalizedParams') : null;
+        if ($normalizedParams instanceof NormalizedParams) {
+            return $normalizedParams;
+        }
+        return NormalizedParams::createFromServerParams($_SERVER);
     }
 }

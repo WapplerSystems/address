@@ -9,6 +9,7 @@ namespace WapplerSystems\Address\Utility;
  * For the full copyright and license information, please read the
  * LICENSE.txt file that was distributed with this source code.
  */
+use Psr\Http\Message\ServerRequestInterface;
 use TYPO3\CMS\Core\Log\LogManager;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
 use TYPO3\CMS\Core\Utility\StringUtility;
@@ -58,11 +59,18 @@ class Page
      * @param string $properties comma separated list of properties
      * @param mixed $object object or array to get the properties
      * @param string $prefix optional prefix
+     * @param ServerRequestInterface|null $request current request, falls back to $GLOBALS['TYPO3_REQUEST']
      */
-    public static function setRegisterProperties($properties, $object, $prefix = 'address')
+    public static function setRegisterProperties($properties, $object, $prefix = 'address', ?ServerRequestInterface $request = null)
     {
         if (!empty($properties) && !is_null(($object))) {
             $cObj = GeneralUtility::makeInstance(ContentObjectRenderer::class);
+            // Without setRequest() ContentObjectRenderer::getRequest() falls back to
+            // $GLOBALS['TYPO3_REQUEST'] itself, which is deprecated since TYPO3 v14.
+            $request ??= $GLOBALS['TYPO3_REQUEST'] ?? null;
+            if ($request instanceof ServerRequestInterface) {
+                $cObj->setRequest($request);
+            }
             $items = GeneralUtility::trimExplode(',', $properties, true);
 
             $register = [];

@@ -10,9 +10,11 @@ namespace WapplerSystems\Address\ViewHelpers;
  * LICENSE.txt file that was distributed with this source code.
  */
 
+use Psr\Http\Message\ServerRequestInterface;
 use TYPO3\CMS\Core\MetaTag\MetaTagManagerRegistry;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
 use TYPO3Fluid\Fluid\Core\ViewHelper\AbstractViewHelper;
+use WapplerSystems\Address\Utility\Url;
 
 /**
  * ViewHelper to render meta tags
@@ -71,10 +73,13 @@ class MetaTagViewHelper extends AbstractViewHelper
         $useCurrentDomain = $this->arguments['useCurrentDomain'];
         $forceAbsoluteUrl = $this->arguments['forceAbsoluteUrl'];
         $content = (string)$this->arguments['content'];
+        $request = $this->renderingContext->hasAttribute(ServerRequestInterface::class)
+            ? $this->renderingContext->getAttribute(ServerRequestInterface::class)
+            : null;
 
         // set current domain
         if ($useCurrentDomain) {
-            $content = GeneralUtility::getIndpEnv('TYPO3_REQUEST_URL');
+            $content = Url::getNormalizedParams($request)->getRequestUrl();
         }
 
         // prepend current domain
@@ -82,7 +87,7 @@ class MetaTagViewHelper extends AbstractViewHelper
             $parsedPath = parse_url($content);
             if (is_array($parsedPath) && !isset($parsedPath['host'])) {
                 $content
-                    = rtrim(GeneralUtility::getIndpEnv('TYPO3_SITE_URL'), '/')
+                    = rtrim(Url::getNormalizedParams($request)->getSiteUrl(), '/')
                     . '/'
                     . ltrim($content, '/');
             }

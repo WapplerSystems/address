@@ -286,5 +286,13 @@ class LinkViewHelper extends AbstractTagBasedViewHelper
     protected function init()
     {
         $this->cObj = GeneralUtility::makeInstance(ContentObjectRenderer::class);
+        // Without setRequest() ContentObjectRenderer::getRequest() falls back to
+        // $GLOBALS['TYPO3_REQUEST'], which is deprecated since TYPO3 v14.
+        $request = $this->renderingContext->hasAttribute(ServerRequestInterface::class)
+            ? $this->renderingContext->getAttribute(ServerRequestInterface::class)
+            : ($GLOBALS['TYPO3_REQUEST'] ?? null);
+        if ($request instanceof ServerRequestInterface) {
+            $this->cObj->setRequest($request);
+        }
     }
 }

@@ -289,7 +289,7 @@ class AddressController extends AddressBaseController
         $this->view->assignMultiple($assignedValues);
 
         if ($address !== null) {
-            Page::setRegisterProperties($this->settings['detail']['registerProperties'] ?? false, $address);
+            Page::setRegisterProperties($this->settings['detail']['registerProperties'] ?? false, $address, 'address', $this->request);
             Cache::addCacheTagsByAddressRecords([$address]);
             Cache::addCacheTagsByAddressRecords($address->getRelated()->toArray());
 
@@ -659,6 +659,7 @@ JS;
             foreach ($stdWrapProperties as $key) {
                 if (is_array($typoScriptArray[$key . '.'] ?? null)) {
                     $cObj = GeneralUtility::makeInstance(ContentObjectRenderer::class);
+                    $cObj->setRequest($this->request);
                     $originalSettings[$key] = $cObj->stdWrap(
                         $typoScriptArray[$key] ?? '',
                         $typoScriptArray[$key . '.']
