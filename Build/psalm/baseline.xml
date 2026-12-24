@@ -39,9 +39,4 @@
       <code><![CDATA[\TYPO3\CMS\Backend\Form\FormEngine]]></code>
     </UndefinedDocblockClass>
   </file>
-  <file src="Classes/Utility/TypoScript.php">
-    <NoValue>
-      <code><![CDATA[$foundInCurrentTs]]></code>
-    </NoValue>
-  </file>
 </files>
