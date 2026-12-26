@@ -43,16 +43,16 @@
 			<target state="needs-translation">Display the result of the search</target></trans-unit>
       <trans-unit id="plugin.category_list.title" xml:space="preserve">
 				<source>Category menu</source>
-			<target state="needs-translation">Category menu</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Categoriemenu</target></trans-unit>
       <trans-unit id="plugin.category_list.description" xml:space="preserve">
 				<source>Display a menu of categories. The menu can be used to filter a list view dynamically.</source>
-			<target state="needs-translation">Display a menu of categories. The menu can be used to filter a list view dynamically.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Een menu van categorieën weergeven. Het menu kan worden gebruikt om dynamisch een lijstweergave te filteren.</target></trans-unit>
       <trans-unit id="plugin.tag_list.title" xml:space="preserve">
 				<source>Tag list</source>
-			<target state="needs-translation">Tag list</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Lijst labels</target></trans-unit>
       <trans-unit id="plugin.tag_list.description" xml:space="preserve">
 				<source>Display a list of tags. The list can be used to filter a list view dynamically.</source>
-			<target state="needs-translation">Display a list of tags. The list can be used to filter a list view dynamically.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Een lijst met labels weergeven. De lijst kan worden gebruikt om dynamisch een lijstweergave te filteren.</target></trans-unit>
       <trans-unit id="plugin.map.title" xml:space="preserve">
 				<source>Map</source>
 			<target state="needs-translation">Map</target></trans-unit>
@@ -61,13 +61,13 @@
 			<target state="needs-translation">Display a map with addresses.</target></trans-unit>
       <trans-unit id="flexforms_tab.settings" xml:space="preserve">
 				<source>Settings</source>
-			<target state="needs-translation">Settings</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Instellingen</target></trans-unit>
       <trans-unit id="flexforms_tab.additional" xml:space="preserve">
 				<source>Additional</source>
-			<target state="needs-translation">Additional</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Aanvullend</target></trans-unit>
       <trans-unit id="flexforms_tab.template" xml:space="preserve">
 				<source>Template</source>
-			<target state="needs-translation">Template</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Sjabloon</target></trans-unit>
       <trans-unit id="flexforms_tab.map" xml:space="preserve">
 				<source>Map</source>
 			<target state="needs-translation">Map</target></trans-unit>
@@ -100,7 +100,7 @@
       </trans-unit>
       <trans-unit id="flexforms_general.mode" xml:space="preserve">
 				<source>What to display</source>
-			<target state="needs-translation">What to display</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Wat weergeven</target></trans-unit>
       <trans-unit id="flexforms_general.mode.address_list" xml:space="preserve">
 				<source>List view</source>
 			<target state="needs-translation">List view</target></trans-unit>
@@ -127,37 +127,37 @@
 			<target state="needs-translation">Search</target></trans-unit>
       <trans-unit id="flexforms_general.mode.optgroup_others" xml:space="preserve">
 				<source>Others</source>
-			<target state="needs-translation">Others</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Overige</target></trans-unit>
       <trans-unit id="flexforms_general.mode.tag_list" xml:space="preserve">
 				<source>Tag list</source>
 			<target state="needs-translation">Tag list</target></trans-unit>
       <trans-unit id="flexforms_general.archiveRestriction" xml:space="preserve">
 				<source>Archive</source>
-			<target state="needs-translation">Archive</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Archief</target></trans-unit>
       <trans-unit id="flexforms_general.archiveRestriction.active" xml:space="preserve">
 				<source>Only active (non archived)</source>
-			<target state="needs-translation">Only active (non archived)</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Alleen actief (niet gearchiveerd)</target></trans-unit>
       <trans-unit id="flexforms_general.archiveRestriction.archived" xml:space="preserve">
 				<source>Archived</source>
-			<target state="needs-translation">Archived</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Gearchiveerd</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy" xml:space="preserve">
 				<source>Sort by</source>
-			<target state="needs-translation">Sort by</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Sorteren op</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.uid" xml:space="preserve">
 				<source>Uid</source>
-			<target state="needs-translation">Uid</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Uid</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.sorting" xml:space="preserve">
 				<source>Manual sorting</source>
-			<target state="needs-translation">Manual sorting</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Handmatige sortering</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.tstamp" xml:space="preserve">
 				<source>Last edited</source>
-			<target state="needs-translation">Last edited</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Laatst bewerkt</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.crdate" xml:space="preserve">
 				<source>Created</source>
 			<target state="needs-translation">Created</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.title" xml:space="preserve">
 				<source>Title</source>
-			<target state="needs-translation">Title</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Titel</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.manual" xml:space="preserve">
 				<source>Manual</source>
 			<target state="needs-translation">Manual</target></trans-unit>
@@ -166,49 +166,49 @@
 			<target state="needs-translation">Selection</target></trans-unit>
       <trans-unit id="flexforms_general.orderDirection" xml:space="preserve">
 				<source>Sort direction</source>
-			<target state="needs-translation">Sort direction</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Sorteervolgorde</target></trans-unit>
       <trans-unit id="flexforms_general.orderDirection.asc" xml:space="preserve">
 				<source>Ascending</source>
-			<target state="needs-translation">Ascending</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Oplopend</target></trans-unit>
       <trans-unit id="flexforms_general.orderDirection.desc" xml:space="preserve">
 				<source>Descending</source>
-			<target state="needs-translation">Descending</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Aflopend</target></trans-unit>
       <trans-unit id="flexforms_general.dateField" xml:space="preserve">
 				<source>Date field to use</source>
 			<target state="needs-translation">Date field to use</target></trans-unit>
       <trans-unit id="flexforms_general.dateField.datetime" xml:space="preserve">
 				<source>Given date/time</source>
-			<target state="needs-translation">Given date/time</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Opgegeven datum / tijd</target></trans-unit>
       <trans-unit id="flexforms_general.dateField.archive" xml:space="preserve">
 				<source>Archive date</source>
 			<target state="needs-translation">Archive date</target></trans-unit>
       <trans-unit id="flexforms_general.categories" xml:space="preserve">
 				<source>Category selection</source>
-			<target state="needs-translation">Category selection</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Categorie selectie</target></trans-unit>
       <trans-unit id="flexforms_general.categoryConjunction" xml:space="preserve">
 				<source>Category mode</source>
-			<target state="needs-translation">Category mode</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Categorie modus</target></trans-unit>
       <trans-unit id="flexforms_general.categoryConjunction.all" xml:space="preserve">
 				<source>Don't care, show all</source>
 			<target state="needs-translation">Don't care, show all</target></trans-unit>
       <trans-unit id="flexforms_general.categoryConjunction.or" xml:space="preserve">
 				<source>Show items with selected categories (OR)</source>
-			<target state="needs-translation">Show items with selected categories (OR)</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Items laten zien met geselecteerde categorieën (OR)</target></trans-unit>
       <trans-unit id="flexforms_general.categoryConjunction.and" xml:space="preserve">
 				<source>Show items with selected categories (AND)</source>
-			<target state="needs-translation">Show items with selected categories (AND)</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Items laten zien met geselecteerde categorieën (AND)</target></trans-unit>
       <trans-unit id="flexforms_general.categoryConjunction.notand" xml:space="preserve">
 				<source>Do NOT show items with selected categories (AND)</source>
-			<target state="needs-translation">Do NOT show items with selected categories (AND)</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Items NIET laten zien met geselecteerde categorieën (AND)</target></trans-unit>
       <trans-unit id="flexforms_general.categoryConjunction.notor" xml:space="preserve">
 				<source>Do NOT show items with selected categories (OR)</source>
-			<target state="needs-translation">Do NOT show items with selected categories (OR)</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Items NIET laten zien met geselecteerde categorieën (OR)</target></trans-unit>
       <trans-unit id="flexforms_general.includeSubCategories" xml:space="preserve">
 				<source>Include subcategories</source>
 			<target state="needs-translation">Include subcategories</target></trans-unit>
       <trans-unit id="flexforms_general.timeRestriction" xml:space="preserve">
 				<source>Time limit (LOW): higher than given time</source>
-			<target state="needs-translation">Time limit (LOW): higher than given time</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Tijd limiet</target></trans-unit>
       <trans-unit id="flexforms_general.timeRestrictionHigh" xml:space="preserve">
 				<source>Time limit (HIGH): Address less than given time</source>
 			<target state="needs-translation">Time limit (HIGH): Address less than given time</target></trans-unit>
@@ -474,7 +474,7 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">Address administration</target></trans-unit>
       <trans-unit id="administration.nopageselected" xml:space="preserve">
 				<source>Please click the page title in the page tree to the left to show the records on that page.</source>
-			<target state="needs-translation">Please click the page title in the page tree to the left to show the records on that page.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Klik op de paginatitel in de paginaboom links om de records op die pagina weer te geven.</target></trans-unit>
       <trans-unit id="administration.addressPidListing.header" xml:space="preserve">
 				<source>List pages with count of address &amp; category records</source>
 			<target state="needs-translation">List pages with count of address &amp; category records</target></trans-unit>
