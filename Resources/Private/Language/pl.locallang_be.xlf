@@ -61,13 +61,13 @@
 			<target state="needs-translation">Display a map with addresses.</target></trans-unit>
       <trans-unit id="flexforms_tab.settings" xml:space="preserve">
 				<source>Settings</source>
-			<target state="needs-translation">Settings</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Ustawienia</target></trans-unit>
       <trans-unit id="flexforms_tab.additional" xml:space="preserve">
 				<source>Additional</source>
-			<target state="needs-translation">Additional</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Dodatkowe</target></trans-unit>
       <trans-unit id="flexforms_tab.template" xml:space="preserve">
 				<source>Template</source>
-			<target state="needs-translation">Template</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Szablon</target></trans-unit>
       <trans-unit id="flexforms_tab.map" xml:space="preserve">
 				<source>Map</source>
 			<target state="needs-translation">Map</target></trans-unit>
@@ -120,7 +120,7 @@
       </trans-unit>
       <trans-unit id="flexforms_general.mode" xml:space="preserve">
 				<source>What to display</source>
-			<target state="needs-translation">What to display</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Co pokazywać</target></trans-unit>
       <trans-unit id="flexforms_general.mode.address_list" xml:space="preserve">
 				<source>List view</source>
 			<target state="needs-translation">List view</target></trans-unit>
@@ -138,31 +138,31 @@
 			<target state="needs-translation">Search result</target></trans-unit>
       <trans-unit id="flexforms_general.mode.category_list" xml:space="preserve">
 				<source>Category Menu</source>
-			<target state="needs-translation">Category Menu</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Menu kategorii</target></trans-unit>
       <trans-unit id="flexforms_general.mode.not_configured" xml:space="preserve">
 				<source>No view yet configured</source>
 			<target state="needs-translation">No view yet configured</target></trans-unit>
       <trans-unit id="flexforms_general.mode.optgroup_search" xml:space="preserve">
 				<source>Search</source>
-			<target state="needs-translation">Search</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Szukaj</target></trans-unit>
       <trans-unit id="flexforms_general.mode.optgroup_others" xml:space="preserve">
 				<source>Others</source>
-			<target state="needs-translation">Others</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Inne</target></trans-unit>
       <trans-unit id="flexforms_general.mode.tag_list" xml:space="preserve">
 				<source>Tag list</source>
-			<target state="needs-translation">Tag list</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Lista tagów</target></trans-unit>
       <trans-unit id="flexforms_general.archiveRestriction" xml:space="preserve">
 				<source>Archive</source>
-			<target state="needs-translation">Archive</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Archiwum</target></trans-unit>
       <trans-unit id="flexforms_general.archiveRestriction.active" xml:space="preserve">
 				<source>Only active (non archived)</source>
-			<target state="needs-translation">Only active (non archived)</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Tylko aktywne (niearchiwizowane)</target></trans-unit>
       <trans-unit id="flexforms_general.archiveRestriction.archived" xml:space="preserve">
 				<source>Archived</source>
-			<target state="needs-translation">Archived</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Zarchiwizowane</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy" xml:space="preserve">
 				<source>Sort by</source>
-			<target state="needs-translation">Sort by</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Sortuj wg</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.uid" xml:space="preserve">
 				<source>Uid</source>
 			<target state="needs-translation">Uid</target></trans-unit>
@@ -174,10 +174,10 @@
 			<target state="needs-translation">Last edited</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.crdate" xml:space="preserve">
 				<source>Created</source>
-			<target state="needs-translation">Created</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Utworzony</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.title" xml:space="preserve">
 				<source>Title</source>
-			<target state="needs-translation">Title</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Tytuł</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.manual" xml:space="preserve">
 				<source>Manual</source>
 			<target state="needs-translation">Manual</target></trans-unit>
@@ -192,28 +192,28 @@
 			<target state="needs-translation">Country</target></trans-unit>
       <trans-unit id="flexforms_general.orderDirection" xml:space="preserve">
 				<source>Sort direction</source>
-			<target state="needs-translation">Sort direction</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Kierunek sortowania</target></trans-unit>
       <trans-unit id="flexforms_general.orderDirection.asc" xml:space="preserve">
 				<source>Ascending</source>
-			<target state="needs-translation">Ascending</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Rosnąco</target></trans-unit>
       <trans-unit id="flexforms_general.orderDirection.desc" xml:space="preserve">
 				<source>Descending</source>
-			<target state="needs-translation">Descending</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Malejąco</target></trans-unit>
       <trans-unit id="flexforms_general.dateField" xml:space="preserve">
 				<source>Date field to use</source>
 			<target state="needs-translation">Date field to use</target></trans-unit>
       <trans-unit id="flexforms_general.dateField.datetime" xml:space="preserve">
 				<source>Given date/time</source>
-			<target state="needs-translation">Given date/time</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Podana data/czas</target></trans-unit>
       <trans-unit id="flexforms_general.dateField.archive" xml:space="preserve">
 				<source>Archive date</source>
-			<target state="needs-translation">Archive date</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Data archiwum</target></trans-unit>
       <trans-unit id="flexforms_general.categories" xml:space="preserve">
 				<source>Category selection</source>
-			<target state="needs-translation">Category selection</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Wybór kategorii</target></trans-unit>
       <trans-unit id="flexforms_general.categoryConjunction" xml:space="preserve">
 				<source>Category mode</source>
-			<target state="needs-translation">Category mode</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Tryb kategorii</target></trans-unit>
       <trans-unit id="flexforms_general.categoryConjunction.all" xml:space="preserve">
 				<source>Don't care, show all</source>
 			<target state="needs-translation">Don't care, show all</target></trans-unit>
@@ -231,7 +231,7 @@
 			<target state="needs-translation">Do NOT show items with selected categories (OR)</target></trans-unit>
       <trans-unit id="flexforms_general.includeSubCategories" xml:space="preserve">
 				<source>Include subcategories</source>
-			<target state="needs-translation">Include subcategories</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Uwzględnij podkategorie</target></trans-unit>
       <trans-unit id="flexforms_general.timeRestriction" xml:space="preserve">
 				<source>Time limit (LOW): higher than given time</source>
 			<target state="needs-translation">Time limit (LOW): higher than given time</target></trans-unit>
@@ -258,10 +258,10 @@
 			<target state="needs-translation">Allow preview of hidden records</target></trans-unit>
       <trans-unit id="flexforms_general.previewHiddenRecords.I.0" xml:space="preserve">
 				<source>No</source>
-			<target state="needs-translation">No</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Nie</target></trans-unit>
       <trans-unit id="flexforms_general.previewHiddenRecords.I.1" xml:space="preserve">
 				<source>Yes</source>
-			<target state="needs-translation">Yes</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Tak</target></trans-unit>
       <trans-unit id="flexforms_general.previewHiddenRecords.I.2" xml:space="preserve">
 				<source>Defined in TypoScript</source>
 			<target state="needs-translation">Defined in TypoScript</target></trans-unit>
@@ -392,13 +392,13 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">Define pid of tag records:Tags are collected on one central page.</target></trans-unit>
       <trans-unit id="extmng.archiveDate" xml:space="preserve">
 				<source>Archive Date: Define if the archive date is a &quot;Date&quot; or &quot;Date &amp; Time&quot;</source>
-			<target state="needs-translation">Archive Date: Define if the archive date is a "Date" or "Date &amp; Time"</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Data archiwum: określ, czy datą archiwum jest "Data” czy „Data i godzina”</target></trans-unit>
       <trans-unit id="extmng.archiveDate.date" xml:space="preserve">
 				<source>Date</source>
-			<target state="needs-translation">Date</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Data</target></trans-unit>
       <trans-unit id="extmng.archiveDate.datetime" xml:space="preserve">
 				<source>Date &amp; Time</source>
-			<target state="needs-translation">Date &amp; Time</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Data i Czas</target></trans-unit>
       <trans-unit id="extmng.showImporter" xml:space="preserve">
 				<source>Show importer:Backend module to import into address</source>
 			<target state="needs-translation">Show importer:Backend module to import into address</target></trans-unit>
@@ -449,7 +449,7 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">No pid for the tag record could be found by reading settings of Extension Manager!</target></trans-unit>
       <trans-unit id="tag_suggest_error_no-tag-created" xml:space="preserve">
 				<source>No new tag created!</source>
-			<target state="needs-translation">No new tag created!</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Nowy tag nie został dodany!</target></trans-unit>
       <trans-unit id="tag_suggest_error_no-pid-defined" xml:space="preserve">
 				<source>No page defined to save tag. Please add the id in the settings of the extension manager.</source>
 			<target state="needs-translation">No page defined to save tag. Please add the id in the settings of the extension manager.</target></trans-unit>
@@ -458,25 +458,25 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">Settings</target></trans-unit>
       <trans-unit id="module.recursive" xml:space="preserve">
 				<source>Recursive</source>
-			<target state="needs-translation">Recursive</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Rekursywnie</target></trans-unit>
       <trans-unit id="module.timeRange" xml:space="preserve">
 				<source>Time range</source>
-			<target state="needs-translation">Time range</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Zakres czasu</target></trans-unit>
       <trans-unit id="module.timeRestriction" xml:space="preserve">
 				<source>Time Restriction</source>
-			<target state="needs-translation">Time Restriction</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Ograniczenie czasowe</target></trans-unit>
       <trans-unit id="module.timeRestrictionHigh" xml:space="preserve">
 				<source>Time Restriction High</source>
 			<target state="needs-translation">Time Restriction High</target></trans-unit>
       <trans-unit id="module.createNewCategory" xml:space="preserve">
 				<source>Create a new category</source>
-			<target state="needs-translation">Create a new category</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Dodaj nową kategorię</target></trans-unit>
       <trans-unit id="module.createNewAddressRecord" xml:space="preserve">
 				<source>Create new address record</source>
 			<target state="needs-translation">Create new address record</target></trans-unit>
       <trans-unit id="module.createNewTag" xml:space="preserve">
 				<source>Create new tag record</source>
-			<target state="needs-translation">Create new tag record</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Dodaj nowy tag</target></trans-unit>
       <trans-unit id="module.topAddressYes" xml:space="preserve">
 				<source>Yes</source>
 			<target state="needs-translation">Yes</target></trans-unit>
@@ -485,7 +485,7 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">No</target></trans-unit>
       <trans-unit id="module.searchWord" xml:space="preserve">
 				<source>Search</source>
-			<target state="needs-translation">Search</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Szukaj</target></trans-unit>
       <trans-unit id="module.addressListing" xml:space="preserve">
 				<source>Address Listing</source>
 			<target state="needs-translation">Address Listing</target></trans-unit>
@@ -514,7 +514,7 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">No limit defined in setting "%s"! Include the default TypoScript in the root page.</target></trans-unit>
       <trans-unit id="administration.toggleForm" xml:space="preserve">
 				<source>Show/Hide filter</source>
-			<target state="needs-translation">Show/Hide filter</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Pokaż/Ukryj filtry</target></trans-unit>
       <trans-unit id="administration.noaddressfound" xml:space="preserve">
 				<source>No address found</source>
 			<target state="needs-translation">No address found</target></trans-unit>
@@ -526,13 +526,13 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">See all pages containing address records</target></trans-unit>
       <trans-unit id="administration.filter.hidden" xml:space="preserve">
 				<source>Hidden</source>
-			<target state="needs-translation">Hidden</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Ukryte</target></trans-unit>
       <trans-unit id="administration.filter.hidden.hidden" xml:space="preserve">
 				<source>only hidden</source>
-			<target state="needs-translation">only hidden</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">tylko ukryte</target></trans-unit>
       <trans-unit id="administration.filter.hidden.nonHidden" xml:space="preserve">
 				<source>only non-hidden</source>
-			<target state="needs-translation">only non-hidden</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">tylko nieukryte</target></trans-unit>
       <trans-unit id="address-folder" xml:space="preserve">
 				<source>Address</source>
 			<target state="needs-translation">Address</target></trans-unit>
@@ -579,7 +579,7 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
       </trans-unit>
       <trans-unit id="hiddenContentElements.title">
         <source>Content elements are hidden</source>
-        <target state="needs-translation">Content elements are hidden</target>
+        <target state="needs-review-translation" state-qualifier="leveraged-tm">Elementy treści są ukryte</target>
       </trans-unit>
       <trans-unit id="hiddenContentElements.description">
         <source>Content elements are hidden in sys folders of type "address"!</source>
