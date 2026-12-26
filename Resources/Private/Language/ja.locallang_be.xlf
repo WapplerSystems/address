@@ -61,13 +61,13 @@
 			<target state="needs-translation">Display a map with addresses.</target></trans-unit>
       <trans-unit id="flexforms_tab.settings" xml:space="preserve">
 				<source>Settings</source>
-			<target state="needs-translation">Settings</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">設定</target></trans-unit>
       <trans-unit id="flexforms_tab.additional" xml:space="preserve">
 				<source>Additional</source>
 			<target state="needs-translation">Additional</target></trans-unit>
       <trans-unit id="flexforms_tab.template" xml:space="preserve">
 				<source>Template</source>
-			<target state="needs-translation">Template</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">テンプレート</target></trans-unit>
       <trans-unit id="flexforms_tab.map" xml:space="preserve">
 				<source>Map</source>
 			<target state="needs-translation">Map</target></trans-unit>
