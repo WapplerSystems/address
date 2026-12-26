@@ -165,7 +165,7 @@
 			<target state="needs-translation">Sort by</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.uid" xml:space="preserve">
 				<source>Uid</source>
-			<target state="needs-translation">Uid</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">UID</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.sorting" xml:space="preserve">
 				<source>Manual sorting</source>
 			<target state="needs-translation">Manual sorting</target></trans-unit>
@@ -291,10 +291,10 @@
 			<target state="needs-translation">Map renderer</target></trans-unit>
       <trans-unit id="flexforms_additional.templateSwitch.1" xml:space="preserve">
 				<source>1</source>
-			<target state="needs-translation">1</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">1</target></trans-unit>
       <trans-unit id="flexforms_additional.templateSwitch.2" xml:space="preserve">
 				<source>2</source>
-			<target state="needs-translation">2</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">2</target></trans-unit>
       <trans-unit id="flexforms_additional.detailPid" xml:space="preserve">
 				<source>Page ID for single address display</source>
 			<target state="needs-translation">Page ID for single address display</target></trans-unit>
@@ -386,7 +386,7 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">Use content element relation:If set, content elements can be added to address records.</target></trans-unit>
       <trans-unit id="extmng.contentElementPreview" xml:space="preserve">
 				<source>Improved preview of content element relations:If set, the preview in the backend is rendered as in the page module.</source>
-			<target state="needs-translation">Improved preview of content element relations:If set, the preview in the backend is rendered as in the page module.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Forbedret forhåndsvisning av innholdselementer: Hvis satt, vises forhåndsvisning i backend som i side-modulen.</target></trans-unit>
       <trans-unit id="extmng.tagPid" xml:space="preserve">
 				<source>Define pid of tag records:Tags are collected on one central page.</source>
 			<target state="needs-translation">Define pid of tag records:Tags are collected on one central page.</target></trans-unit>
@@ -416,10 +416,10 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">Enable a RTE for the teaser field.</target></trans-unit>
       <trans-unit id="extmng.dateTimeNotRequired" xml:space="preserve">
 				<source>Disable required date field:If set, the date field is not required and not filled automatically when creating a new record.</source>
-			<target state="needs-translation">Disable required date field:If set, the date field is not required and not filled automatically when creating a new record.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Deaktiver påkrevd datofelt. Dersom valgt, er ikke datofelt påkrevd og ikke fylt ut automatisk når du oppretter en ny artikkel.</target></trans-unit>
       <trans-unit id="extmng.hidePageTreeForAdministrationModule" xml:space="preserve">
 				<source>Hide page tree for Administration module: To simplify the usability, hide the page tree for the administration module.</source>
-			<target state="needs-translation">Hide page tree for Administration module: To simplify the usability, hide the page tree for the administration module.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Skjul sidetre for administrasjonsmodul: For å forenkle brukergrensesnittet, skjul sidetreet for administrasjonsmodulen.</target></trans-unit>
       <trans-unit id="extmng.slugBehaviour" xml:space="preserve">
 				<source>Slug behaviour: uniqueInSite: The same slug can be used for address in different sites. Use this setting *only* if no address records are shared between sites. "unique" means that same address title will lead to different slug names.</source>
 			<target state="needs-translation">Slug behaviour: uniqueInSite: The same slug can be used for address in different sites. Use this setting *only* if no address records are shared between sites. "unique" means that same address title will lead to different slug names.</target></trans-unit>
