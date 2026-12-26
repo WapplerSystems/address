@@ -147,10 +147,10 @@
 			<target state="needs-translation">Search</target></trans-unit>
       <trans-unit id="flexforms_general.mode.optgroup_others" xml:space="preserve">
 				<source>Others</source>
-			<target state="needs-translation">Others</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Altele</target></trans-unit>
       <trans-unit id="flexforms_general.mode.tag_list" xml:space="preserve">
 				<source>Tag list</source>
-			<target state="needs-translation">Tag list</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Listă cu etichete</target></trans-unit>
       <trans-unit id="flexforms_general.archiveRestriction" xml:space="preserve">
 				<source>Archive</source>
 			<target state="needs-translation">Archive</target></trans-unit>
@@ -165,7 +165,7 @@
 			<target state="needs-translation">Sort by</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.uid" xml:space="preserve">
 				<source>Uid</source>
-			<target state="needs-translation">Uid</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Uid</target></trans-unit>
       <trans-unit id="flexforms_general.orderBy.sorting" xml:space="preserve">
 				<source>Manual sorting</source>
 			<target state="needs-translation">Manual sorting</target></trans-unit>
@@ -231,7 +231,7 @@
 			<target state="needs-translation">Do NOT show items with selected categories (OR)</target></trans-unit>
       <trans-unit id="flexforms_general.includeSubCategories" xml:space="preserve">
 				<source>Include subcategories</source>
-			<target state="needs-translation">Include subcategories</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Include subcategorii</target></trans-unit>
       <trans-unit id="flexforms_general.timeRestriction" xml:space="preserve">
 				<source>Time limit (LOW): higher than given time</source>
 			<target state="needs-translation">Time limit (LOW): higher than given time</target></trans-unit>
@@ -258,19 +258,19 @@
 			<target state="needs-translation">Allow preview of hidden records</target></trans-unit>
       <trans-unit id="flexforms_general.previewHiddenRecords.I.0" xml:space="preserve">
 				<source>No</source>
-			<target state="needs-translation">No</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Nu</target></trans-unit>
       <trans-unit id="flexforms_general.previewHiddenRecords.I.1" xml:space="preserve">
 				<source>Yes</source>
-			<target state="needs-translation">Yes</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Da</target></trans-unit>
       <trans-unit id="flexforms_general.previewHiddenRecords.I.2" xml:space="preserve">
 				<source>Defined in TypoScript</source>
-			<target state="needs-translation">Defined in TypoScript</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Definit în TypoScript</target></trans-unit>
       <trans-unit id="flexforms_general.recursive.I.inherit" xml:space="preserve">
 				<source>Defined in TypoScript</source>
-			<target state="needs-translation">Defined in TypoScript</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Definit în TypoScript</target></trans-unit>
       <trans-unit id="flexforms_general.no-constraint" xml:space="preserve">
 				<source>[no constraint]</source>
-			<target state="needs-translation">[no constraint]</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">[fără constrângere]</target></trans-unit>
       <trans-unit id="flexforms_general.tags" xml:space="preserve">
 				<source>Tag selection</source>
 			<target state="needs-translation">Tag selection</target></trans-unit>
@@ -291,10 +291,10 @@
 			<target state="needs-translation">Map renderer</target></trans-unit>
       <trans-unit id="flexforms_additional.templateSwitch.1" xml:space="preserve">
 				<source>1</source>
-			<target state="needs-translation">1</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">1</target></trans-unit>
       <trans-unit id="flexforms_additional.templateSwitch.2" xml:space="preserve">
 				<source>2</source>
-			<target state="needs-translation">2</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">2</target></trans-unit>
       <trans-unit id="flexforms_additional.detailPid" xml:space="preserve">
 				<source>Page ID for single address display</source>
 			<target state="needs-translation">Page ID for single address display</target></trans-unit>
@@ -315,7 +315,7 @@
 			<target state="needs-translation">Hide the pagination</target></trans-unit>
       <trans-unit id="flexforms_additional.itemsPerPage" xml:space="preserve">
 				<source>Items per Page</source>
-			<target state="needs-translation">Items per Page</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Articole pe pagină</target></trans-unit>
       <trans-unit id="flexforms_additional.topAddressFirst" xml:space="preserve">
 				<source>Sort &quot;Top address&quot; before</source>
 			<target state="needs-translation">Sort "Top address" before</target></trans-unit>
@@ -330,19 +330,19 @@
 			<target state="needs-translation">Exclude already displayed address</target></trans-unit>
       <trans-unit id="flexforms_additional.tags" xml:space="preserve">
 				<source>Tags</source>
-			<target state="needs-translation">Tags</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Etichete</target></trans-unit>
       <trans-unit id="pagemodule.pageNotAvailable" xml:space="preserve">
 				<source>Page with uid &quot;%s&quot; is not available anymore!</source>
-			<target state="needs-translation">Page with uid "%s" is not available anymore!</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Pagina cu uid "%s" nu mai este disponibilă!</target></trans-unit>
       <trans-unit id="pagemodule.recordNotAvailable" xml:space="preserve">
 				<source>Record with uid "%s" is not available anymore!</source>
-			<target state="needs-translation">Record with uid "%s" is not available anymore!</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Înregistrarea cu uid "%s" nu mai este disponibilă!</target></trans-unit>
       <trans-unit id="pagemodule.addressNotAvailable" xml:space="preserve">
 				<source>Address record with uid &quot;%s&quot; is not available anymore!</source>
 			<target state="needs-translation">Address record with uid "%s" is not available anymore!</target></trans-unit>
       <trans-unit id="pagemodule.switchToPage" xml:space="preserve">
 				<source>Switch to this page</source>
-			<target state="needs-translation">Switch to this page</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Treceți la această pagină</target></trans-unit>
       <trans-unit id="pagemodule_simple" xml:space="preserve">
 				<source>Simple list</source>
 			<target state="needs-translation">Simple list</target></trans-unit>
@@ -386,7 +386,7 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">Use content element relation:If set, content elements can be added to address records.</target></trans-unit>
       <trans-unit id="extmng.contentElementPreview" xml:space="preserve">
 				<source>Improved preview of content element relations:If set, the preview in the backend is rendered as in the page module.</source>
-			<target state="needs-translation">Improved preview of content element relations:If set, the preview in the backend is rendered as in the page module.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Previzualizarea elementelor îmbunătățită: Dacă este setată previzualizarea este afișată ca și în modulul Pagină.</target></trans-unit>
       <trans-unit id="extmng.tagPid" xml:space="preserve">
 				<source>Define pid of tag records:Tags are collected on one central page.</source>
 			<target state="needs-translation">Define pid of tag records:Tags are collected on one central page.</target></trans-unit>
@@ -404,16 +404,16 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">Show importer:Backend module to import into address</target></trans-unit>
       <trans-unit id="extmng.storageUidImporter" xml:space="preserve">
 				<source>UID of storage to use when importing files/images:Default (fileadmin) storage is 1</source>
-			<target state="needs-translation">UID of storage to use when importing files/images:Default (fileadmin) storage is 1</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">UID-ul spațiului de stocare folosit la importarea fișierelor/imaginilor: Spațiul de stocare implicit este 1 (fileadmin)</target></trans-unit>
       <trans-unit id="extmng.resourceFolderImporter" xml:space="preserve">
 				<source>In which folder should the importer save files/images (has to exist)</source>
-			<target state="needs-translation">In which folder should the importer save files/images (has to exist)</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">In ce director trebuie importante fișierele/imaginile (trebuie creat în prealabil)</target></trans-unit>
       <trans-unit id="extmng.showAdministrationModule" xml:space="preserve">
 				<source>Show administration module:Backend module to administrate address records</source>
 			<target state="needs-translation">Show administration module:Backend module to administrate address records</target></trans-unit>
       <trans-unit id="extmng.rteForTeaser" xml:space="preserve">
 				<source>Enable a RTE for the teaser field.</source>
-			<target state="needs-translation">Enable a RTE for the teaser field.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Activează RTE pentru câmpul "teaser".</target></trans-unit>
       <trans-unit id="extmng.dateTimeNotRequired" xml:space="preserve">
 				<source>Disable required date field:If set, the date field is not required and not filled automatically when creating a new record.</source>
 			<target state="needs-translation">Disable required date field:If set, the date field is not required and not filled automatically when creating a new record.</target></trans-unit>
