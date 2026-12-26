@@ -56,7 +56,7 @@
 			<target state="needs-translation">Categories</target></trans-unit>
       <trans-unit id="tags" xml:space="preserve">
 				<source>Tags</source>
-			<target state="needs-translation">Tags</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Etichette</target></trans-unit>
       <trans-unit id="entry" xml:space="preserve">
 				<source>entry</source>
 			<target state="needs-translation">entry</target></trans-unit>
@@ -100,6 +100,9 @@
       <trans-unit id="hdl.contact" xml:space="preserve">
 				<source>Contact</source>
 			<target state="needs-translation">Contact</target></trans-unit>
+      <trans-unit id="hdl.company" xml:space="preserve">
+				<source>Company</source>
+			<target state="needs-translation">Company</target></trans-unit>
       <trans-unit id="lbl.telephone" xml:space="preserve">
 				<source>Telephone</source>
 			<target state="needs-translation">Telephone</target></trans-unit>
