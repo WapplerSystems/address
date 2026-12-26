@@ -17,10 +17,10 @@
 			<target state="needs-translation">Keyword</target></trans-unit>
       <trans-unit id="search-minimumDate" xml:space="preserve">
 				<source>Minimum Date</source>
-			<target state="needs-translation">Minimum Date</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Najwcześniejsza data</target></trans-unit>
       <trans-unit id="search-maximumDate" xml:space="preserve">
 				<source>Maximum Date</source>
-			<target state="needs-translation">Maximum Date</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Najpóźniejsza data</target></trans-unit>
       <trans-unit id="btn.details" xml:space="preserve">
 				<source>View details</source>
 			<target state="needs-translation">View details</target></trans-unit>
@@ -32,10 +32,10 @@
 			<target state="needs-translation">Related Address</target></trans-unit>
       <trans-unit id="related-files" xml:space="preserve">
 				<source>Related Files</source>
-			<target state="needs-translation">Related Files</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Powiązane pliki</target></trans-unit>
       <trans-unit id="related-links" xml:space="preserve">
 				<source>Related Links</source>
-			<target state="needs-translation">Related Links</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Powiązane linki</target></trans-unit>
       <trans-unit id="author" xml:space="preserve">
 				<source>created by %s</source>
 			<target state="needs-translation">created by %s</target></trans-unit>
@@ -47,28 +47,28 @@
 			<target state="needs-translation">Page %s of %s.</target></trans-unit>
       <trans-unit id="paginate_next" xml:space="preserve">
 				<source>Next</source>
-			<target state="needs-translation">Next</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Następna</target></trans-unit>
       <trans-unit id="paginate_previous" xml:space="preserve">
 				<source>Previous</source>
-			<target state="needs-translation">Previous</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Poprzednia</target></trans-unit>
       <trans-unit id="categories" xml:space="preserve">
 				<source>Categories</source>
-			<target state="needs-translation">Categories</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Kategorie</target></trans-unit>
       <trans-unit id="tags" xml:space="preserve">
 				<source>Tags</source>
-			<target state="needs-translation">Tags</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Tagi</target></trans-unit>
       <trans-unit id="entry" xml:space="preserve">
 				<source>entry</source>
-			<target state="needs-translation">entry</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">wpis</target></trans-unit>
       <trans-unit id="entries" xml:space="preserve">
 				<source>entries</source>
-			<target state="needs-translation">entries</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">wpisy</target></trans-unit>
       <trans-unit id="list_noaddressfound" xml:space="preserve">
 				<source>No address available.</source>
 			<target state="needs-translation">No address available.</target></trans-unit>
       <trans-unit id="list_nocategoriesfound" xml:space="preserve">
 				<source>No categories available.</source>
-			<target state="needs-translation">No categories available.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Brak dostępnych kategorii.</target></trans-unit>
       <trans-unit id="addressNotFound" xml:space="preserve">
 				<source>The address record is not available anymore.</source>
 			<target state="needs-translation">The address record is not available anymore.</target></trans-unit>
@@ -90,16 +90,19 @@
       </trans-unit>
       <trans-unit id="paginate_next" xml:space="preserve">
 				<source>Next</source>
-			<target state="needs-translation">Next</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Następna</target></trans-unit>
       <trans-unit id="paginate_previous" xml:space="preserve">
 				<source>Previous</source>
-			<target state="needs-translation">Previous</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Poprzednia</target></trans-unit>
       <trans-unit id="hdl.address" xml:space="preserve">
 				<source>Address</source>
 			<target state="needs-translation">Address</target></trans-unit>
       <trans-unit id="hdl.contact" xml:space="preserve">
 				<source>Contact</source>
 			<target state="needs-translation">Contact</target></trans-unit>
+      <trans-unit id="hdl.company" xml:space="preserve">
+				<source>Company</source>
+			<target state="needs-translation">Company</target></trans-unit>
       <trans-unit id="lbl.telephone" xml:space="preserve">
 				<source>Telephone</source>
 			<target state="needs-translation">Telephone</target></trans-unit>
