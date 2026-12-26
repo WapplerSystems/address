@@ -100,6 +100,9 @@
       <trans-unit id="hdl.contact" xml:space="preserve">
 				<source>Contact</source>
 			<target>crwdns415849:0crwdne415849:0</target></trans-unit>
+      <trans-unit id="hdl.company" xml:space="preserve">
+				<source>Company</source>
+			<target>crwdns424091:0crwdne424091:0</target></trans-unit>
       <trans-unit id="lbl.telephone" xml:space="preserve">
 				<source>Telephone</source>
 			<target>crwdns415851:0crwdne415851:0</target></trans-unit>
