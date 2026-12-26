@@ -19,7 +19,7 @@
 					Plugin is capable of displaying the detail view as well.</target></trans-unit>
       <trans-unit id="plugin.list.title" xml:space="preserve">
 				<source>Address list view</source>
-			<target state="needs-translation">Address list view</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Adressliste</target></trans-unit>
       <trans-unit id="plugin.list.description" xml:space="preserve">
 				<source>Display of addresses chosen by various optional properties like storage page, categories,...</source>
 			<target state="needs-translation">Display of addresses chosen by various optional properties like storage page, categories,...</target></trans-unit>
