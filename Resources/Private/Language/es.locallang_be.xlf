@@ -208,7 +208,7 @@
 			<target state="needs-translation">Include subcategories</target></trans-unit>
       <trans-unit id="flexforms_general.timeRestriction" xml:space="preserve">
 				<source>Time limit (LOW): higher than given time</source>
-			<target state="needs-translation">Time limit (LOW): higher than given time</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Límite de tiempo (por debajo): más grande del tiempo dado.</target></trans-unit>
       <trans-unit id="flexforms_general.timeRestrictionHigh" xml:space="preserve">
 				<source>Time limit (HIGH): Address less than given time</source>
 			<target state="needs-translation">Time limit (HIGH): Address less than given time</target></trans-unit>
