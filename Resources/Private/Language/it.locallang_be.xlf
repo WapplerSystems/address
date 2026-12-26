@@ -43,16 +43,16 @@
 			<target state="needs-translation">Display the result of the search</target></trans-unit>
       <trans-unit id="plugin.category_list.title" xml:space="preserve">
 				<source>Category menu</source>
-			<target state="needs-translation">Category menu</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Menu categorie</target></trans-unit>
       <trans-unit id="plugin.category_list.description" xml:space="preserve">
 				<source>Display a menu of categories. The menu can be used to filter a list view dynamically.</source>
-			<target state="needs-translation">Display a menu of categories. The menu can be used to filter a list view dynamically.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Mostra un menu di categorie. Il menu può essere usato per filtrare dinamicamente una visualizzazione a elenco.</target></trans-unit>
       <trans-unit id="plugin.tag_list.title" xml:space="preserve">
 				<source>Tag list</source>
-			<target state="needs-translation">Tag list</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Elenco tag</target></trans-unit>
       <trans-unit id="plugin.tag_list.description" xml:space="preserve">
 				<source>Display a list of tags. The list can be used to filter a list view dynamically.</source>
-			<target state="needs-translation">Display a list of tags. The list can be used to filter a list view dynamically.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Mostra un elenco di tag. L'elenco può essere usato per filtrare dinamicamente una visualizzazione di elenco.</target></trans-unit>
       <trans-unit id="plugin.map.title" xml:space="preserve">
 				<source>Map</source>
 			<target state="needs-translation">Map</target></trans-unit>
@@ -67,7 +67,7 @@
 			<target state="needs-translation">Additional</target></trans-unit>
       <trans-unit id="flexforms_tab.template" xml:space="preserve">
 				<source>Template</source>
-			<target state="needs-translation">Template</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Template</target></trans-unit>
       <trans-unit id="flexforms_tab.map" xml:space="preserve">
 				<source>Map</source>
 			<target state="needs-translation">Map</target></trans-unit>
@@ -234,7 +234,7 @@
 			<target state="needs-translation">Include subcategories</target></trans-unit>
       <trans-unit id="flexforms_general.timeRestriction" xml:space="preserve">
 				<source>Time limit (LOW): higher than given time</source>
-			<target state="needs-translation">Time limit (LOW): higher than given time</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Limite temporale (MINIMO): superiore alla data indicata</target></trans-unit>
       <trans-unit id="flexforms_general.timeRestrictionHigh" xml:space="preserve">
 				<source>Time limit (HIGH): Address less than given time</source>
 			<target state="needs-translation">Time limit (HIGH): Address less than given time</target></trans-unit>
@@ -371,7 +371,7 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">Categories from site root</target></trans-unit>
       <trans-unit id="extmng.categoryRestriction.pages_tsconfig" xml:space="preserve">
 				<source>Page TsConfig</source>
-			<target state="needs-translation">Page TsConfig</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">TSconfig della pagina</target></trans-unit>
       <trans-unit id="extmng.categoryRestriction.none" xml:space="preserve">
 				<source>No restriction</source>
 			<target state="needs-translation">No restriction</target></trans-unit>
@@ -476,7 +476,7 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">Create new address record</target></trans-unit>
       <trans-unit id="module.createNewTag" xml:space="preserve">
 				<source>Create new tag record</source>
-			<target state="needs-translation">Create new tag record</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Crea una nuova etichetta</target></trans-unit>
       <trans-unit id="module.topAddressYes" xml:space="preserve">
 				<source>Yes</source>
 			<target state="needs-translation">Yes</target></trans-unit>
@@ -562,13 +562,13 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. This fe
 			<target state="needs-translation">The configuration for the import is incomplete!</target></trans-unit>
       <trans-unit id="import.error.configuration.resourceFolderImporter" xml:space="preserve">
 				<source>Please define the setting "resourceFolderImporter" in the configuration of the extension manager! The given directory will contain all imported files.</source>
-			<target state="needs-translation">Please define the setting "resourceFolderImporter" in the configuration of the extension manager! The given directory will contain all imported files.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Si prega di definire l'impostazione "resourceFolderImporter" nella configurazione del gestore delle estensioni! La cartella specificata conterrà tutti i file importati.</target></trans-unit>
       <trans-unit id="import.error.configuration.resourceFolderImporter.notExist" xml:space="preserve">
 				<source>The directory defined in the setting "resourceFolderImporter" does not exist!</source>
 			<target state="needs-translation">The directory defined in the setting "resourceFolderImporter" does not exist!</target></trans-unit>
       <trans-unit id="import.error.configuration.storageUidImporter" xml:space="preserve">
 				<source>Please define the setting "storageUidImporter" in the configuration of the extension manager! The given id is the used file storage.</source>
-			<target state="needs-translation">Please define the setting "storageUidImporter" in the configuration of the extension manager! The given id is the used file storage.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Si prega di definire l'impostazione "storageUidImporter" nella configurazione del gestore delle estensioni! L'id specificato indicherà lo storage dei file.</target></trans-unit>
       <trans-unit id="record.savingdisabled.header">
         <source>Saving is disabled</source>
         <target state="needs-translation">Saving is disabled</target>
