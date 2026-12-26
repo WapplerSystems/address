@@ -89,6 +89,13 @@ plugin.tx_address {
       registerProperties = keywords,title
       showPrevNext = 0
 
+      # small OpenStreetMap map below the address, only for records with coordinates
+      map {
+        enabled = {$plugin.tx_address.settings.detail.map.enabled}
+        zoom = {$plugin.tx_address.settings.detail.map.zoom}
+        height = {$plugin.tx_address.settings.detail.map.height}
+      }
+
       # media configuration
       media {
         image {

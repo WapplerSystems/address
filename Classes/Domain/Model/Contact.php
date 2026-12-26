@@ -78,6 +78,14 @@ class Contact extends AbstractValueObject
     /**
      * @return int
      */
+    /**
+     * Whether the content is an http(s) URL, so templates can render it as a link.
+     */
+    public function getIsUrl(): bool
+    {
+        return preg_match('#^https?://#i', trim($this->content ?? '')) === 1;
+    }
+
     public function getSorting(): int
     {
         return $this->sorting;

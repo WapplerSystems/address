@@ -102,6 +102,10 @@
 				<source>Contact</source>
 				<target state="final">Kontakt</target>
 			</trans-unit>
+			<trans-unit id="hdl.company" xml:space="preserve" approved="yes">
+				<source>Company</source>
+				<target state="final">Firma</target>
+			</trans-unit>
 			<trans-unit id="lbl.telephone" xml:space="preserve" approved="yes">
 				<source>Telephone</source>
 				<target state="final">Telefon</target>
