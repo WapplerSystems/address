@@ -43,16 +43,16 @@
 			<target state="needs-translation">Display the result of the search</target></trans-unit>
       <trans-unit id="plugin.category_list.title" xml:space="preserve">
 				<source>Category menu</source>
-			<target state="needs-translation">Category menu</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Меню категорий</target></trans-unit>
       <trans-unit id="plugin.category_list.description" xml:space="preserve">
 				<source>Display a menu of categories. The menu can be used to filter a list view dynamically.</source>
-			<target state="needs-translation">Display a menu of categories. The menu can be used to filter a list view dynamically.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Отображение меню категорий. Меню можно использовать в качестве динамического фильтра списка статей.</target></trans-unit>
       <trans-unit id="plugin.tag_list.title" xml:space="preserve">
 				<source>Tag list</source>
-			<target state="needs-translation">Tag list</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Список меток</target></trans-unit>
       <trans-unit id="plugin.tag_list.description" xml:space="preserve">
 				<source>Display a list of tags. The list can be used to filter a list view dynamically.</source>
-			<target state="needs-translation">Display a list of tags. The list can be used to filter a list view dynamically.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Отображение списка тегов. Список может быть использован для динамического фильтра списка.</target></trans-unit>
       <trans-unit id="plugin.map.title" xml:space="preserve">
 				<source>Map</source>
 			<target state="needs-translation">Map</target></trans-unit>
