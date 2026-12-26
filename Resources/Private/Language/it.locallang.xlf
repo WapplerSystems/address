@@ -56,7 +56,7 @@
 			<target state="needs-translation">Categories</target></trans-unit>
       <trans-unit id="tags" xml:space="preserve">
 				<source>Tags</source>
-			<target state="needs-translation">Tags</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Etichette</target></trans-unit>
       <trans-unit id="entry" xml:space="preserve">
 				<source>entry</source>
 			<target state="needs-translation">entry</target></trans-unit>
