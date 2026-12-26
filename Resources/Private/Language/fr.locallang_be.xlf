@@ -43,16 +43,16 @@
 			<target state="needs-translation">Display the result of the search</target></trans-unit>
       <trans-unit id="plugin.category_list.title" xml:space="preserve">
 				<source>Category menu</source>
-			<target state="needs-translation">Category menu</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Menu des catégories</target></trans-unit>
       <trans-unit id="plugin.category_list.description" xml:space="preserve">
 				<source>Display a menu of categories. The menu can be used to filter a list view dynamically.</source>
-			<target state="needs-translation">Display a menu of categories. The menu can be used to filter a list view dynamically.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Afficher un menu de catégories. Le menu peut être utilisé pour filtrer une vue de liste dynamiquement.</target></trans-unit>
       <trans-unit id="plugin.tag_list.title" xml:space="preserve">
 				<source>Tag list</source>
-			<target state="needs-translation">Tag list</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Liste de tags</target></trans-unit>
       <trans-unit id="plugin.tag_list.description" xml:space="preserve">
 				<source>Display a list of tags. The list can be used to filter a list view dynamically.</source>
-			<target state="needs-translation">Display a list of tags. The list can be used to filter a list view dynamically.</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Affiche une liste de tags. La liste peut être utilisée pour filtrer une vue de liste dynamiquement.</target></trans-unit>
       <trans-unit id="plugin.map.title" xml:space="preserve">
 				<source>Map</source>
 			<target state="needs-translation">Map</target></trans-unit>
@@ -234,7 +234,7 @@
 			<target state="needs-translation">Include subcategories</target></trans-unit>
       <trans-unit id="flexforms_general.timeRestriction" xml:space="preserve">
 				<source>Time limit (LOW): higher than given time</source>
-			<target state="needs-translation">Time limit (LOW): higher than given time</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Limite de temps (BASSE) : supérieur au temps imparti</target></trans-unit>
       <trans-unit id="flexforms_general.timeRestrictionHigh" xml:space="preserve">
 				<source>Time limit (HIGH): Address less than given time</source>
 			<target state="needs-translation">Time limit (HIGH): Address less than given time</target></trans-unit>
