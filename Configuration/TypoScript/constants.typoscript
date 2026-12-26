@@ -23,7 +23,7 @@ plugin.tx_address {
   contact {
 
     # cat=plugin.tx_address/enable; type=int; label=Page ID of the contact page
-    pagePid =
+    pageId =
 
   }
 
@@ -53,6 +53,17 @@ plugin.tx_address {
         apiUrl = http://maps.google.com/maps/api/geocode/json
       }
 
+    }
+
+    detail {
+      map {
+        # cat=plugin.tx_address/enable/c; type=boolean; label=Detail view: show an OpenStreetMap map when the record has coordinates (uses the leaflet tile server below)
+        enabled = 0
+        # cat=plugin.tx_address/enable/d; type=int+; label=Detail view: zoom level of the map
+        zoom = 14
+        # cat=plugin.tx_address/enable/e; type=int+; label=Detail view: height of the map in pixels
+        height = 300
+      }
     }
 
     leaflet {

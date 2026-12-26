@@ -82,51 +82,64 @@
 
                 </div>
                 <div class="col-12 col-md-8">
-
-                    <p><b>
-                        <f:translate key="hdl.contact">Contact</f:translate>
-                    </b><br/>
-                        <f:if condition="{address.phone}"><f:translate key="lbl.telephone">Telephone</f:translate>: {address.phone}<br/></f:if>
-                        <f:if condition="{address.fax}"><f:translate key="lbl.fax">Fax</f:translate>: {address.fax}<br/></f:if>
-
-                        <f:if condition="{address.directContact} && {address.email}">
-                            <f:then>
-                                <f:link.email email="{address.email}"/>
-                            </f:then>
-                            <f:else>
-                                <f:if condition="{settings.contact.pageId}">
-                                    <f:link.action pageUid="{settings.contact.pageId}" arguments="{address:address.uid}">
-                                        <f:translate key="btn.contact">Contact</f:translate>
-                                    </f:link.action>
-                                </f:if>
-
-                            </f:else>
-                        </f:if>
-
-
-                    </p>
-
-
-                    <p><b>
-                        <f:translate key="hdl.address">Address</f:translate>
-                    </b><br/>
-                        <f:if condition="{address.address}">
-                            <f:then>
-                                <f:format.nl2br>{address.address}</f:format.nl2br>
-                            </f:then>
-                            <f:else>
-                                <f:if condition="{address.isPerson} && {address.hasRelatedCompany}">
-                                    <f:format.nl2br>{address.relatedCompany.address}</f:format.nl2br>
-                                </f:if>
-                            </f:else>
-                        </f:if>
-                    </p>
-
+                    <f:if condition="{address.contacts} || {address.phone} || {address.fax} || {address.email} || {settings.contact.pageId}">
+                        <p class="address-detail-contacts"><b>
+                            <f:translate key="hdl.contact">Contact</f:translate>
+                        </b><br/>
+                            <f:for each="{address.contacts}" as="contact">
+                                <f:render section="contact" arguments="{contact: contact}"/>
+                            </f:for>
+                            <f:comment>Legacy fields, no longer editable in the backend but still present in older records</f:comment>
+                            <f:if condition="{address.phone}"><f:translate key="lbl.telephone">Telephone</f:translate>: <ad:link.telephone number="{address.phone}">{address.phone}</ad:link.telephone><br/></f:if>
+                            <f:if condition="{address.fax}"><f:translate key="lbl.fax">Fax</f:translate>: {address.fax}<br/></f:if>
+                            <f:if condition="{address.directContact} && {address.email}">
+                                <f:then>
+                                    <f:link.email email="{address.email}"/><br/>
+                                </f:then>
+                                <f:else>
+                                    <f:if condition="{settings.contact.pageId}">
+                                        <f:link.action pageUid="{settings.contact.pageId}" arguments="{address:address.uid}">
+                                            <f:translate key="btn.contact">Contact</f:translate>
+                                        </f:link.action>
+                                    </f:if>
+                                </f:else>
+                            </f:if>
+                        </p>
+                    </f:if>
+                    <f:if condition="{address.address} || {address.city}">
+                        <f:then>
+                            <p class="address-detail-address"><b>
+                                <f:translate key="hdl.address">Address</f:translate>
+                            </b><br/>
+                                <f:render section="postalAddress" arguments="{address: address}"/>
+                            </p>
+                        </f:then>
+                        <f:else>
+                            <f:if condition="{address.isPerson} && {address.hasRelatedCompany}">
+                                <p class="address-detail-address"><b>
+                                    <f:translate key="hdl.address">Address</f:translate>
+                                </b><br/>
+                                    <f:render section="postalAddress" arguments="{address: address.relatedCompany}"/>
+                                </p>
+                            </f:if>
+                        </f:else>
+                    </f:if>
+                    <f:if condition="{address.isPerson} && {address.hasRelatedCompany}">
+                        <p class="address-detail-company"><b>
+                            <f:translate key="hdl.company">Company</f:translate>
+                        </b><br/>
+                            <f:if condition="{settings.detailPid}">
+                                <f:then>
+                                    <ad:link address="{address.relatedCompany}" settings="{settings}" title="{address.relatedCompany.title}">{address.relatedCompany.title}</ad:link>
+                                </f:then>
+                                <f:else>
+                                    {address.relatedCompany.title}
+                                </f:else>
+                            </f:if>
+                        </p>
+                    </f:if>
                 </div>
-
-
             </div>
-
             <f:if condition="{address.teaser}">
                 <f:comment> teaser </f:comment>
                 <div class="teaser-text" itemprop="description">
@@ -205,5 +218,39 @@
 
         </f:else>
     </f:if>
+</f:section>
+
+<f:section name="postalAddress">
+    <f:if condition="{address.address}"><f:format.nl2br>{address.address}</f:format.nl2br><br/></f:if>
+    <f:if condition="{address.zip} || {address.city}">{address.zip} {address.city}<br/></f:if>
+    <f:if condition="{address.country}">{address.country}</f:if>
+</f:section>
+
+<f:section name="contact">
+    <f:switch expression="{contact.type}">
+        <f:case value="email">
+            <f:link.email email="{contact.content}">{contact.content}</f:link.email><br/>
+        </f:case>
+        <f:case value="telephone">
+            <f:translate key="lbl.telephone">Telephone</f:translate>: <ad:link.telephone number="{contact.content}">{contact.content}</ad:link.telephone><br/>
+        </f:case>
+        <f:case value="mobilephone">
+            <f:translate key="LLL:EXT:address/Resources/Private/Language/locallang_db.xlf:tx_address_domain_model_contact.type.mobilePhone">Mobile phone</f:translate>: <ad:link.telephone number="{contact.content}">{contact.content}</ad:link.telephone><br/>
+        </f:case>
+        <f:case value="fax">
+            <f:translate key="lbl.fax">Fax</f:translate>: {contact.content}<br/>
+        </f:case>
+        <f:case value="threema">
+            Threema: {contact.content}<br/>
+        </f:case>
+        <f:defaultCase>
+            <f:comment>website, blog and social networks: a link when the content is a URL</f:comment>
+            <f:translate key="LLL:EXT:address/Resources/Private/Language/locallang_db.xlf:tx_address_domain_model_contact.type.{contact.type}">{contact.type}</f:translate>:
+            <f:if condition="{contact.isUrl}">
+                <f:then><a href="{contact.content}" target="_blank" rel="noopener">{contact.content}</a></f:then>
+                <f:else>{contact.content}</f:else>
+            </f:if><br/>
+        </f:defaultCase>
+    </f:switch>
 </f:section>
 </html>

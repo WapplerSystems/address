@@ -97,6 +97,9 @@
 			<trans-unit id="hdl.contact" xml:space="preserve">
 				<source>Contact</source>
 			</trans-unit>
+			<trans-unit id="hdl.company" xml:space="preserve">
+				<source>Company</source>
+			</trans-unit>
 			<trans-unit id="lbl.telephone" xml:space="preserve">
 				<source>Telephone</source>
 			</trans-unit>

@@ -1,8 +1,30 @@
 <html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
-	  xmlns:ad="http://typo3.org/ns/WapplerSystems/Address/ViewHelpers"
-	  data-namespace-typo3-fluid="true">
+      xmlns:ad="http://typo3.org/ns/WapplerSystems/Address/ViewHelpers"
+      data-namespace-typo3-fluid="true">
 
-
-
+<f:comment>
+    Small OpenStreetMap map for the detail view. Off by default
+    (plugin.tx_address.settings.detail.map.enabled), rendered only for records with coordinates.
+    Tile server, attribution and referrer policy are shared with the map plugin (settings.leaflet).
+    The map is initialised by DetailMap.js from the data attributes, so no inline script is needed.
+    The tile URL fallback lives in DetailMap.js: a literal z/x/y placeholder in braces here would be parsed by Fluid.
+</f:comment>
+<f:if condition="{settings.detail.map.enabled} && {address.latitude} && {address.longitude}">
+    <f:asset.css identifier="leaflet" href="EXT:address/Resources/Public/CSS/Frontend/leaflet/leaflet.css" />
+    <f:asset.script identifier="leaflet" src="EXT:address/Resources/Public/JavaScript/Frontend/leaflet/leaflet.js"/>
+    <f:asset.script identifier="address-detail-map" src="EXT:address/Resources/Public/JavaScript/Frontend/DetailMap.js" defer="1"/>
+    <div class="address-detail-map mb-4"
+         style="height: {f:if(condition: settings.detail.map.height, then: settings.detail.map.height, else: 300)}px;"
+         data-address-detail-map="1"
+         data-lat="{address.latitude}"
+         data-lng="{address.longitude}"
+         data-zoom="{f:if(condition: settings.detail.map.zoom, then: settings.detail.map.zoom, else: 14)}"
+         data-title="{address.title}"
+         data-tiles="{settings.leaflet.tileserverUrl}"
+         data-attribution="{settings.leaflet.attribution}"
+         data-referrer-policy="{settings.leaflet.referrerPolicy}"
+         data-marker-icon="{f:uri.resource(path: 'EXT:address/Resources/Public/Images/leaflet/marker-icon.png')}"
+         data-marker-shadow="{f:uri.resource(path: 'EXT:address/Resources/Public/Images/leaflet/marker-shadow.png')}"></div>
+</f:if>
 
 </html>

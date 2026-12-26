@@ -259,7 +259,7 @@ class LinkViewHelper extends AbstractTagBasedViewHelper
      */
     protected function getDetailPidFromDefaultDetailPid(array $settings, Address $address)
     {
-        return (int)$settings['defaultDetailPid'];
+        return (int)($settings['defaultDetailPid'] ?? 0);
     }
 
     protected function getDetailPidFromRecord(array $settings, Address $address) : int
@@ -276,7 +276,7 @@ class LinkViewHelper extends AbstractTagBasedViewHelper
      */
     protected function getDetailPidFromFlexform(array $settings, Address $address)
     {
-        return (int)$settings['detailPid'];
+        return (int)($settings['detailPid'] ?? 0);
     }
 
     /**
