@@ -311,7 +311,7 @@
 			<target state="needs-translation">Address: Category restriction</target></trans-unit>
       <trans-unit id="notes" xml:space="preserve">
 				<source>Notes</source>
-			<target state="needs-translation">Notes</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Notater</target></trans-unit>
       <trans-unit id="location" xml:space="preserve">
 				<source>Location</source>
 			<target state="needs-translation">Location</target></trans-unit>
