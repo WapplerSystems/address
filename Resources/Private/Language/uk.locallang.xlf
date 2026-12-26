@@ -32,10 +32,10 @@
 			<target state="needs-translation">Related Address</target></trans-unit>
       <trans-unit id="related-files" xml:space="preserve">
 				<source>Related Files</source>
-			<target state="needs-translation">Related Files</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Пов'язані файли</target></trans-unit>
       <trans-unit id="related-links" xml:space="preserve">
 				<source>Related Links</source>
-			<target state="needs-translation">Related Links</target></trans-unit>
+			<target state="needs-review-translation" state-qualifier="leveraged-tm">Пов'язані посилання</target></trans-unit>
       <trans-unit id="author" xml:space="preserve">
 				<source>created by %s</source>
 			<target state="needs-translation">created by %s</target></trans-unit>
