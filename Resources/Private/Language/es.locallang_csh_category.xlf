@@ -1,41 +1,52 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <xliff version="1.0">
-  <file source-language="en" datatype="plaintext" original="messages" date="2014-06-02T11:47:26Z" product-name="address" target-language="es-ES">
+  <file source-language="en" target-language="es" datatype="plaintext" original="messages" product-name="address">
     <header/>
     <body>
-      <trans-unit id=".description" xml:space="preserve">
-				<source>Category record</source>
-			<target state="needs-translation">Category record</target></trans-unit>
-      <trans-unit id=".details" xml:space="preserve">
-				<source>Category for address records.</source>
-			<target state="needs-translation">Category for address records.</target></trans-unit>
-      <trans-unit id="_.seeAlso" xml:space="preserve">
-				<source>See also the website http://www.address.com/</source>
-			<target state="needs-translation">See also the website http://www.address.com/</target></trans-unit>
-      <trans-unit id="sys_language_uid.description" xml:space="preserve">
-				<source>Language of the category</source>
-			<target state="needs-translation">Language of the category</target></trans-unit>
-      <trans-unit id="hidden.description" xml:space="preserve">
-				<source>Hidden categories are never shown in the frontend.</source>
-			<target state="needs-translation">Hidden categories are never shown in the frontend.</target></trans-unit>
-      <trans-unit id="title.description" xml:space="preserve">
-				<source>Title of the category</source>
-			<target state="needs-translation">Title of the category</target></trans-unit>
-      <trans-unit id="parentcategory.description" xml:space="preserve">
-				<source>Select a parent category of this record to build a category tree.</source>
-			<target state="needs-translation">Select a parent category of this record to build a category tree.</target></trans-unit>
-      <trans-unit id="image.description" xml:space="preserve">
-				<source>Optional image of a category.</source>
-			<target state="needs-translation">Optional image of a category.</target></trans-unit>
-      <trans-unit id="description.description" xml:space="preserve">
-				<source>Optional description of a category.</source>
-			<target state="needs-translation">Optional description of a category.</target></trans-unit>
-      <trans-unit id="single_pid.description" xml:space="preserve">
-				<source>Choose a page which is used to show the detail view of address records related with this category. This setting is overridden with a configured page inside the plugin's settings.</source>
-			<target state="needs-translation">Choose a page which is used to show the detail view of address records related with this category. This setting is overridden with a configured page inside the plugin's settings.</target></trans-unit>
-      <trans-unit id="shortcut.description" xml:space="preserve">
-				<source>Optional link of a category.</source>
-			<target state="needs-translation">Optional link of a category.</target></trans-unit>
+      <trans-unit id=".description" resname=".description" xml:space="preserve">
+        <source>Category record</source>
+        <target state="final">Registro de categoría</target>
+      </trans-unit>
+      <trans-unit id=".details" resname=".details" xml:space="preserve">
+        <source>Category for address records.</source>
+        <target state="final">Categoría para registros de dirección.</target>
+      </trans-unit>
+      <trans-unit id="_.seeAlso" resname="_.seeAlso" xml:space="preserve">
+        <source>See also the website http://www.address.com/</source>
+        <target state="final">Consulte además la página web http://www.dirección.com/</target>
+      </trans-unit>
+      <trans-unit id="sys_language_uid.description" resname="sys_language_uid.description" xml:space="preserve">
+        <source>Language of the category</source>
+        <target state="final">Idioma de la categoría</target>
+      </trans-unit>
+      <trans-unit id="hidden.description" resname="hidden.description" xml:space="preserve">
+        <source>Hidden categories are never shown in the frontend.</source>
+        <target state="final">Las categorías ocultas nunca se muestran en el frontend.</target>
+      </trans-unit>
+      <trans-unit id="title.description" resname="title.description" xml:space="preserve">
+        <source>Title of the category</source>
+        <target state="final">Título de la categoría</target>
+      </trans-unit>
+      <trans-unit id="parentcategory.description" resname="parentcategory.description" xml:space="preserve">
+        <source>Select a parent category of this record to build a category tree.</source>
+        <target state="final">Seleccione una categoría de arriba de este registro para crear un árbol de categoría.</target>
+      </trans-unit>
+      <trans-unit id="image.description" resname="image.description" xml:space="preserve">
+        <source>Optional image of a category.</source>
+        <target state="final">Imagen opcional de una categoría.</target>
+      </trans-unit>
+      <trans-unit id="description.description" resname="description.description" xml:space="preserve">
+        <source>Optional description of a category.</source>
+        <target state="final">Descripción opcional de una categoría.</target>
+      </trans-unit>
+      <trans-unit id="single_pid.description" resname="single_pid.description" xml:space="preserve">
+        <source>Choose a page which is used to show the detail view of address records related with this category. This setting is overridden with a configured page inside the plugin's settings.</source>
+        <target state="final">Elija una página la cual sea utilizada para mostrar la vista detallada de los registros de direcciones relacionados con esta categoría. Esta configuración se anula con una página configurada dentro de la configuración del complemento empotrado.</target>
+      </trans-unit>
+      <trans-unit id="shortcut.description" resname="shortcut.description" xml:space="preserve">
+        <source>Optional link of a category.</source>
+        <target state="final">Enlace opcional de una categoría.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
