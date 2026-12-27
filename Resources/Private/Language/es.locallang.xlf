@@ -1,99 +1,116 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <xliff version="1.0">
-  <file source-language="en" datatype="plaintext" original="messages" date="2014-06-02T11:47:10Z" product-name="address" target-language="es-ES">
+  <file source-language="en" target-language="es" datatype="plaintext" original="messages" product-name="address">
     <header/>
     <body>
-      <trans-unit id="msg.searchResultText" xml:space="preserve" approved="yes">
-				<source>There are %1$s results for "%2$s".</source>
-			<target state="final">Hay %1$s resultados para «%2$s».</target></trans-unit>
-      <trans-unit id="btn.searchStart" xml:space="preserve" approved="yes">
-				<source>Start search</source>
-			<target state="final">Comenzar búsqueda</target></trans-unit>
-      <trans-unit id="msg.searchNoResult" xml:space="preserve" approved="yes">
-				<source>No address found.</source>
-			<target state="final">No se ha encontrado ninguna dirección.</target></trans-unit>
-      <trans-unit id="lbl.searchSubject" xml:space="preserve" approved="yes">
-				<source>Keyword</source>
-			<target state="final">Palabra clave</target></trans-unit>
-      <trans-unit id="search-minimumDate" xml:space="preserve" approved="yes">
-				<source>Minimum Date</source>
-			<target state="final">Fecha mínima</target></trans-unit>
-      <trans-unit id="search-maximumDate" xml:space="preserve" approved="yes">
-				<source>Maximum Date</source>
-			<target state="final">Fecha máxima</target></trans-unit>
-      <trans-unit id="btn.details" xml:space="preserve" approved="yes">
-				<source>View details</source>
-			<target state="final">Detalles de vista</target></trans-unit>
-      <trans-unit id="btn.back" xml:space="preserve" approved="yes">
-				<source>Back</source>
-			<target state="final">Atrás</target></trans-unit>
-      <trans-unit id="related-address" xml:space="preserve" approved="yes">
-				<source>Related Address</source>
-			<target state="final">Dirección relacionada</target></trans-unit>
-      <trans-unit id="related-files" xml:space="preserve" approved="yes">
-				<source>Related Files</source>
-			<target state="final">Archivos relacionados</target></trans-unit>
-      <trans-unit id="related-links" xml:space="preserve" approved="yes">
-				<source>Related Links</source>
-			<target state="final">Enlaces relacionados</target></trans-unit>
-      <trans-unit id="author" xml:space="preserve" approved="yes">
-				<source>created by %s</source>
-			<target state="final">creado por %s</target></trans-unit>
-      <trans-unit id="author_simple" xml:space="preserve" approved="yes">
-				<source>created by</source>
-			<target state="final">creado por</target></trans-unit>
-      <trans-unit id="paginate_overall" xml:space="preserve" approved="yes">
-				<source>Page %s of %s.</source>
-			<target state="final">Página %s de %s.</target></trans-unit>
-      <trans-unit id="paginate_next" xml:space="preserve" approved="yes">
-				<source>Next</source>
-			<target state="final">Posterior</target></trans-unit>
-      <trans-unit id="paginate_previous" xml:space="preserve" approved="yes">
-				<source>Previous</source>
-			<target state="final">Anterior</target></trans-unit>
-      <trans-unit id="categories" xml:space="preserve">
-				<source>Categories</source>
-			<target state="translated">Categorías</target></trans-unit>
-      <trans-unit id="tags" xml:space="preserve" approved="yes">
-				<source>Tags</source>
-			<target state="final">Etiquetas</target></trans-unit>
-      <trans-unit id="entry" xml:space="preserve" approved="yes">
-				<source>entry</source>
-			<target state="final">apunte</target></trans-unit>
-      <trans-unit id="entries" xml:space="preserve" approved="yes">
-				<source>entries</source>
-			<target state="final">apuntes</target></trans-unit>
-      <trans-unit id="list_noaddressfound" xml:space="preserve" approved="yes">
-				<source>No address available.</source>
-			<target state="final">Ninguna dirección disponible.</target></trans-unit>
-      <trans-unit id="list_nocategoriesfound" xml:space="preserve" approved="yes">
-				<source>No categories available.</source>
-			<target state="final">No hay categorías disponibles.</target></trans-unit>
-      <trans-unit id="addressNotFound" xml:space="preserve" approved="yes">
-				<source>The address record is not available anymore.</source>
-			<target state="final">El registro de direcciones ya no está más disponible.</target></trans-unit>
-      <trans-unit id="btn.detailPage" approved="yes">
+      <trans-unit id="msg.searchResultText" resname="msg.searchResultText" xml:space="preserve">
+        <source>There are %1$s results for "%2$s".</source>
+        <target state="final">Hay %1$s resultados para «%2$s».</target>
+      </trans-unit>
+      <trans-unit id="btn.searchStart" resname="btn.searchStart" xml:space="preserve">
+        <source>Start search</source>
+        <target state="final">Comenzar búsqueda</target>
+      </trans-unit>
+      <trans-unit id="msg.searchNoResult" resname="msg.searchNoResult" xml:space="preserve">
+        <source>No address found.</source>
+        <target state="final">No se ha encontrado ninguna dirección.</target>
+      </trans-unit>
+      <trans-unit id="lbl.searchSubject" resname="lbl.searchSubject" xml:space="preserve">
+        <source>Keyword</source>
+        <target state="final">Palabra clave</target>
+      </trans-unit>
+      <trans-unit id="search-minimumDate" resname="search-minimumDate" xml:space="preserve">
+        <source>Minimum Date</source>
+        <target state="final">Fecha mínima</target>
+      </trans-unit>
+      <trans-unit id="search-maximumDate" resname="search-maximumDate" xml:space="preserve">
+        <source>Maximum Date</source>
+        <target state="final">Fecha máxima</target>
+      </trans-unit>
+      <trans-unit id="btn.details" resname="btn.details" xml:space="preserve">
+        <source>View details</source>
+        <target state="final">Detalles de vista</target>
+      </trans-unit>
+      <trans-unit id="btn.back" resname="btn.back" xml:space="preserve">
+        <source>Back</source>
+        <target state="final">Atrás</target>
+      </trans-unit>
+      <trans-unit id="related-address" resname="related-address" xml:space="preserve">
+        <source>Related Address</source>
+        <target state="final">Dirección relacionada</target>
+      </trans-unit>
+      <trans-unit id="related-files" resname="related-files" xml:space="preserve">
+        <source>Related Files</source>
+        <target state="final">Archivos relacionados</target>
+      </trans-unit>
+      <trans-unit id="related-links" resname="related-links" xml:space="preserve">
+        <source>Related Links</source>
+        <target state="final">Enlaces relacionados</target>
+      </trans-unit>
+      <trans-unit id="author" resname="author" xml:space="preserve">
+        <source>created by %s</source>
+        <target state="final">creado por %s</target>
+      </trans-unit>
+      <trans-unit id="author_simple" resname="author_simple" xml:space="preserve">
+        <source>created by</source>
+        <target state="final">creado por</target>
+      </trans-unit>
+      <trans-unit id="paginate_overall" resname="paginate_overall" xml:space="preserve">
+        <source>Page %s of %s.</source>
+        <target state="final">Página %s de %s.</target>
+      </trans-unit>
+      <trans-unit id="paginate_next" resname="paginate_next" xml:space="preserve">
+        <source>Next</source>
+        <target state="final">Siguiente</target>
+      </trans-unit>
+      <trans-unit id="paginate_previous" resname="paginate_previous" xml:space="preserve">
+        <source>Previous</source>
+        <target state="final">Anterior</target>
+      </trans-unit>
+      <trans-unit id="categories" resname="categories" xml:space="preserve">
+        <source>Categories</source>
+        <target state="final">Categorías</target>
+      </trans-unit>
+      <trans-unit id="tags" resname="tags" xml:space="preserve">
+        <source>Tags</source>
+        <target state="final">Etiquetas</target>
+      </trans-unit>
+      <trans-unit id="entry" resname="entry" xml:space="preserve">
+        <source>entry</source>
+        <target state="final">apunte</target>
+      </trans-unit>
+      <trans-unit id="entries" resname="entries" xml:space="preserve">
+        <source>entries</source>
+        <target state="final">apuntes</target>
+      </trans-unit>
+      <trans-unit id="list_noaddressfound" resname="list_noaddressfound" xml:space="preserve">
+        <source>No address available.</source>
+        <target state="final">Ninguna dirección disponible.</target>
+      </trans-unit>
+      <trans-unit id="list_nocategoriesfound" resname="list_nocategoriesfound" xml:space="preserve">
+        <source>No categories available.</source>
+        <target state="final">No hay categorías disponibles.</target>
+      </trans-unit>
+      <trans-unit id="addressNotFound" resname="addressNotFound" xml:space="preserve">
+        <source>The address record is not available anymore.</source>
+        <target state="final">El registro de direcciones ya no está más disponible.</target>
+      </trans-unit>
+      <trans-unit id="btn.detailPage" resname="btn.detailPage" xml:space="preserve">
         <source>More information</source>
         <target state="final">Más información</target>
       </trans-unit>
-      <trans-unit id="lbl.searchLocation" approved="yes">
+      <trans-unit id="lbl.searchLocation" resname="lbl.searchLocation" xml:space="preserve">
         <source>Location</source>
         <target state="final">Lugar</target>
       </trans-unit>
-      <trans-unit id="hdl.search" approved="yes">
+      <trans-unit id="hdl.search" resname="hdl.search" xml:space="preserve">
         <source>Search</source>
         <target state="final">Búsqueda</target>
       </trans-unit>
-      <trans-unit id="btn.update" approved="yes">
+      <trans-unit id="btn.update" resname="btn.update" xml:space="preserve">
         <source>Update</source>
         <target state="final">Actualizar</target>
       </trans-unit>
-      <trans-unit id="paginate_next" xml:space="preserve" approved="yes">
-				<source>Next</source>
-			<target state="final">Posterior</target></trans-unit>
-      <trans-unit id="paginate_previous" xml:space="preserve" approved="yes">
-				<source>Previous</source>
-			<target state="final">Anterior</target></trans-unit>
     </body>
   </file>
 </xliff>
