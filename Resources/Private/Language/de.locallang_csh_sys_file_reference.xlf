@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <xliff version="1.0">
-  <file source-language="en" datatype="plaintext" original="messages" date="2016-11-08T22:47:43Z" product-name="address" target-language="de">
+  <file source-language="en" target-language="de" datatype="plaintext" original="messages" product-name="address">
     <header/>
     <body>
-      <trans-unit id="showinpreview.description" xml:space="preserve">
-				<source>If set, this media element will be rendered in the list view (or where it is desired by changing the templates).</source>
-			<target state="needs-translation">If set, this media element will be rendered in the list view (or where it is desired by changing the templates).</target></trans-unit>
+      <trans-unit id="showinpreview.description" resname="showinpreview.description" xml:space="preserve">
+        <source>If set, this media element will be rendered in the list view (or where it is desired by changing the templates).</source>
+        <target state="final">Wenn gesetzt, wird dieses Medienelement in der Listenansicht dargestellt (oder wo es durch Ändern der Vorlagen gewünscht wird).</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
