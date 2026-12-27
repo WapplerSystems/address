@@ -1,29 +1,36 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <xliff version="1.0">
-  <file source-language="en" datatype="plaintext" original="messages" date="2014-06-02T11:47:52Z" product-name="address" target-language="es-ES">
+  <file source-language="en" target-language="es" datatype="plaintext" original="messages" product-name="address">
     <header/>
     <body>
-      <trans-unit id=".description" xml:space="preserve">
-				<source>Link record</source>
-			<target state="translated">Enlace de registro</target></trans-unit>
-      <trans-unit id=".details" xml:space="preserve">
-				<source>Relation to other pages and records.</source>
-			<target state="translated">Relación con otras páginas y registros.</target></trans-unit>
-      <trans-unit id="_.seeAlso" xml:space="preserve">
-				<source>See also the website http://www.address.com/</source>
-			<target state="translated">Consulte además la página web http://www.dirección.com/</target></trans-unit>
-      <trans-unit id="hidden.description" xml:space="preserve">
-				<source>Hidden elements are never shown in the frontend.</source>
-			<target state="translated">Los elementos ocultos nunca se muestran en la parte delantera.</target></trans-unit>
-      <trans-unit id="title.description" xml:space="preserve">
-				<source>Optional title of a link.</source>
-			<target state="translated">Título opcional de un enlace.</target></trans-unit>
-      <trans-unit id="description.description" xml:space="preserve">
-				<source>Description of a link.</source>
-			<target state="translated">Descripción de un enlace.</target></trans-unit>
-      <trans-unit id="uri.description" xml:space="preserve">
-				<source>Link to a file, ... .</source>
-			<target state="translated">Enlace a un archivo, ...</target></trans-unit>
+      <trans-unit id=".description" resname=".description" xml:space="preserve">
+        <source>Link record</source>
+        <target state="final">Enlace de registro</target>
+      </trans-unit>
+      <trans-unit id=".details" resname=".details" xml:space="preserve">
+        <source>Relation to other pages and records.</source>
+        <target state="final">Relación con otras páginas y registros.</target>
+      </trans-unit>
+      <trans-unit id="_.seeAlso" resname="_.seeAlso" xml:space="preserve">
+        <source>See also the website http://www.address.com/</source>
+        <target state="final">Consulte además la página web http://www.dirección.com/</target>
+      </trans-unit>
+      <trans-unit id="hidden.description" resname="hidden.description" xml:space="preserve">
+        <source>Hidden elements are never shown in the frontend.</source>
+        <target state="final">Los elementos ocultos nunca se muestran en la parte delantera.</target>
+      </trans-unit>
+      <trans-unit id="title.description" resname="title.description" xml:space="preserve">
+        <source>Optional title of a link.</source>
+        <target state="final">Título opcional de un enlace.</target>
+      </trans-unit>
+      <trans-unit id="description.description" resname="description.description" xml:space="preserve">
+        <source>Description of a link.</source>
+        <target state="final">Descripción de un enlace.</target>
+      </trans-unit>
+      <trans-unit id="uri.description" resname="uri.description" xml:space="preserve">
+        <source>Link to a file, ... .</source>
+        <target state="final">Enlace a un archivo, ...</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
