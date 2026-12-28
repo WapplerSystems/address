@@ -247,9 +247,29 @@
         <source>Content</source>
         <target state="final">Inhalt</target>
       </trans-unit>
+      <trans-unit id="tx_address_domain_model_markericon" resname="tx_address_domain_model_markericon" xml:space="preserve">
+        <source>Map marker icon</source>
+        <target state="final">Marker-Icon für Karten</target>
+      </trans-unit>
       <trans-unit id="tx_address_domain_model_markericon.icon" resname="tx_address_domain_model_markericon.icon" xml:space="preserve">
         <source>Icon</source>
         <target state="final">Icon</target>
+      </trans-unit>
+      <trans-unit id="tx_address_domain_model_markericon.size" resname="tx_address_domain_model_markericon.size" xml:space="preserve">
+        <source>Rendered size in px</source>
+        <target state="final">Dargestellte Größe in px</target>
+      </trans-unit>
+      <trans-unit id="tx_address_domain_model_markericon.size.description" resname="tx_address_domain_model_markericon.size.description" xml:space="preserve">
+        <source>width,height</source>
+        <target state="final">Breite,Höhe</target>
+      </trans-unit>
+      <trans-unit id="tx_address_domain_model_markericon.anchor" resname="tx_address_domain_model_markericon.anchor" xml:space="preserve">
+        <source>Icon anchor in px</source>
+        <target state="final">Ankerpunkt des Icons in px</target>
+      </trans-unit>
+      <trans-unit id="tx_address_domain_model_markericon.anchor.description" resname="tx_address_domain_model_markericon.anchor.description" xml:space="preserve">
+        <source>x,y</source>
+        <target state="final">x,y</target>
       </trans-unit>
       <trans-unit id="tx_address_domain_model_address.longitude" resname="tx_address_domain_model_address.longitude" xml:space="preserve">
         <source>Longitude</source>
