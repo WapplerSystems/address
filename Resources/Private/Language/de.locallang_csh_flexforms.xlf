@@ -35,9 +35,37 @@
         <source>Include all subcategories of the selected categories too.</source>
         <target state="final">Falls aktiviert, werden alle Unterkategorien der ausgewählten Kategorien ebenfalls berücksichtigt.</target>
       </trans-unit>
+      <trans-unit id="settings.categoryConjunction.details" resname="settings.categoryConjunction.details" xml:space="preserve">
+        <source>"Don't care": No category restriction is set. "Show items with selected categories OR": A address records need to be related with at least one of the selected categories. "Show selected categories AND". A address record need to be related to all selected categories. "Do not show" is the opposite of above.</source>
+        <target state="final">„Nicht berücksichtigen, alles anzeigen“: Es gibt keine Kategorieeinschränkung. „Adressen mit den ausgewählten Kategorien anzeigen (ODER)“: Ein Adressdatensatz muss mindestens einer der ausgewählten Kategorien zugeordnet sein. „Adressen mit den ausgewählten Kategorien anzeigen (UND)“: Ein Adressdatensatz muss allen ausgewählten Kategorien zugeordnet sein. Die NICHT-Varianten bewirken jeweils das Gegenteil.</target>
+      </trans-unit>
+      <trans-unit id="settings.archiveRestriction.description" resname="settings.archiveRestriction.description" xml:space="preserve">
+        <source>Choose between: 1) Show all address records, 2) Show only active address records, 3) Show only archived address records. The archive date is defined in each address record. If no archive date is set, the address record can't be archived.</source>
+        <target state="final">Wählen Sie zwischen: 1) Alle Adressdatensätze anzeigen, 2) Nur aktive Adressdatensätze anzeigen, 3) Nur archivierte Adressdatensätze anzeigen. Das Archivdatum wird in jedem Adressdatensatz festgelegt. Ohne Archivdatum kann ein Adressdatensatz nicht archiviert werden.</target>
+      </trans-unit>
+      <trans-unit id="settings.timeRestriction.description" resname="settings.timeRestriction.description" xml:space="preserve">
+        <source>Set a time limit. This can either be an integer and means seconds, e.g. 86400 means 1 day(60 * 60 * 24) or a string like "-4 days" or "-3 hours". The prepended - is important! Only address items after the given time are shown.</source>
+        <target state="final">Legen Sie eine Zeitgrenze fest. Das kann eine ganze Zahl in Sekunden sein, z. B. 86400 für einen Tag (60 * 60 * 24), oder ein Text wie „-4 days“ oder „-3 hours“. Das vorangestellte Minus ist wichtig! Es werden nur Adressen nach dem angegebenen Zeitpunkt angezeigt.</target>
+      </trans-unit>
+      <trans-unit id="settings.timeRestrictionHigh.description" resname="settings.timeRestrictionHigh.description" xml:space="preserve">
+        <source>Set a time limit. This can either be an integer and means seconds, e.g. 86400 means 1 day(60 * 60 * 24) or a string like "-4 days" or "-3 hours". The prepended - is important! Only address items before the given time are shown.</source>
+        <target state="final">Legen Sie eine Zeitgrenze fest. Das kann eine ganze Zahl in Sekunden sein, z. B. 86400 für einen Tag (60 * 60 * 24), oder ein Text wie „-4 days“ oder „-3 hours“. Das vorangestellte Minus ist wichtig! Es werden nur Adressen vor dem angegebenen Zeitpunkt angezeigt.</target>
+      </trans-unit>
+      <trans-unit id="settings.topAddressRestriction.description" resname="settings.topAddressRestriction.description" xml:space="preserve">
+        <source>A address record can be set as top address. Therefore it can be defined to show either all address records, only top address or only nontop address.</source>
+        <target state="final">Ein Adressdatensatz kann als Top-Adresse markiert werden. Hier legen Sie fest, ob alle Adressdatensätze, nur Top-Adressen oder nur Nicht-Top-Adressen angezeigt werden.</target>
+      </trans-unit>
+      <trans-unit id="settings.singleAddress.description" resname="settings.singleAddress.description" xml:space="preserve">
+        <source>Display the selected single address record.</source>
+        <target state="final">Zeigt den ausgewählten einzelnen Adressdatensatz an.</target>
+      </trans-unit>
       <trans-unit id="settings.previewHiddenRecords.description" resname="settings.previewHiddenRecords.description" xml:space="preserve">
         <source>If set, hidden records are also displayed. This is needed if you want to preview still hidden records. Be aware that any hidden records on the current page are shown as well.</source>
         <target state="final">Wenn gesetzt, werden auch versteckte Datensätze angezeigt. Dies ist erforderlich, wenn Sie noch versteckte Datensätze ansehen möchten. Beachten Sie, dass auch versteckte Datensätze auf der aktuellen Seite angezeigt werden.</target>
+      </trans-unit>
+      <trans-unit id="settings.startingpoint.description" resname="settings.startingpoint.description" xml:space="preserve">
+        <source>Define the pages/sysfolders which hold the address records</source>
+        <target state="final">Legen Sie die Seiten bzw. Ordner fest, in denen die Adressdatensätze liegen</target>
       </trans-unit>
       <trans-unit id="settings.recursive.description" resname="settings.recursive.description" xml:space="preserve">
         <source>Select the recursion level of the startingpoint.</source>
@@ -55,9 +83,17 @@
         <source>Select the page on which the list view is shown.</source>
         <target state="final">Definieren Sie die Seite, auf der sich die Listenansicht befindet.</target>
       </trans-unit>
+      <trans-unit id="settings.limit.description" resname="settings.limit.description" xml:space="preserve">
+        <source>Set the maximum amount of address records to be displayed</source>
+        <target state="final">Legen Sie die maximale Anzahl angezeigter Adressdatensätze fest</target>
+      </trans-unit>
       <trans-unit id="settings.offset.description" resname="settings.offset.description" xml:space="preserve">
         <source>Set the offset to start with. E.g. 3 means that the first 2 records are not rendered.</source>
         <target state="final">Legen Sie fest, ab welchem Datensatz begonnen wird. Beispiel: 3 bedeutet, dass die ersten 2 Datensätze nicht ausgegeben werden.</target>
+      </trans-unit>
+      <trans-unit id="settings.topAddressFirst.description" resname="settings.topAddressFirst.description" xml:space="preserve">
+        <source>If checked: No matter which sorting is defined, top address are shown as first address records.</source>
+        <target state="final">Wenn aktiviert, werden Top-Adressen unabhängig von der Sortierung zuerst angezeigt.</target>
       </trans-unit>
       <trans-unit id="settings.disableOverrideDemand.description" resname="settings.disableOverrideDemand.description" xml:space="preserve">
         <source>If checked, this plugin won't be influenced through the override demand settings which can be e.g. a category via URL parameter.</source>
@@ -78,6 +114,10 @@
       <trans-unit id="settings.cropMaxCharacters.description" resname="settings.cropMaxCharacters.description" xml:space="preserve">
         <source>Define the length of the teaser in chars. The teaser is typically cropped in the list view.</source>
         <target state="final">Legen Sie die Länge des Teasers in Zeichen fest. Der Teaser wird üblicherweise in der Listenansicht gekürzt.</target>
+      </trans-unit>
+      <trans-unit id="settings.templateLayout.description" resname="settings.templateLayout.description" xml:space="preserve">
+        <source>Select a special layout for displaying address records.</source>
+        <target state="final">Wählen Sie ein besonderes Layout für die Anzeige der Adressdatensätze.</target>
       </trans-unit>
     </body>
   </file>
