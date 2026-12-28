@@ -63,7 +63,7 @@ class DataHandler
     ) {
         // Clear category cache
         if ($table === 'sys_category') {
-            $cache = GeneralUtility::makeInstance(CacheManager::class)->getCache('cache_address_category');
+            $cache = GeneralUtility::makeInstance(CacheManager::class)->getCache('address_category');
             $cache->flush();
         }
     }
