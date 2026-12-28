@@ -145,19 +145,19 @@
       </trans-unit>
       <trans-unit id="flexforms_general.categoryConjunction.or" resname="flexforms_general.categoryConjunction.or" xml:space="preserve">
         <source>Show items with selected categories (OR)</source>
-        <target state="final">Zeige Nachrichten mit den ausgewählten Kategorien (ODER)</target>
+        <target state="final">Adressen mit den ausgewählten Kategorien anzeigen (ODER)</target>
       </trans-unit>
       <trans-unit id="flexforms_general.categoryConjunction.and" resname="flexforms_general.categoryConjunction.and" xml:space="preserve">
         <source>Show items with selected categories (AND)</source>
-        <target state="final">Zeige Nachrichten mit den ausgewählten Kategorien (UND)</target>
+        <target state="final">Adressen mit den ausgewählten Kategorien anzeigen (UND)</target>
       </trans-unit>
       <trans-unit id="flexforms_general.categoryConjunction.notand" resname="flexforms_general.categoryConjunction.notand" xml:space="preserve">
         <source>Do NOT show items with selected categories (AND)</source>
-        <target state="final">Zeige Nachrichten mit den ausgewählten Kategorien NICHT (UND)</target>
+        <target state="final">Adressen mit den ausgewählten Kategorien NICHT anzeigen (UND)</target>
       </trans-unit>
       <trans-unit id="flexforms_general.categoryConjunction.notor" resname="flexforms_general.categoryConjunction.notor" xml:space="preserve">
         <source>Do NOT show items with selected categories (OR)</source>
-        <target state="final">Zeige Nachrichten mit den ausgewählten Kategorien NICHT (ODER)</target>
+        <target state="final">Adressen mit den ausgewählten Kategorien NICHT anzeigen (ODER)</target>
       </trans-unit>
       <trans-unit id="flexforms_general.includeSubCategories" resname="flexforms_general.includeSubCategories" xml:space="preserve">
         <source>Include subcategories</source>
@@ -275,6 +275,10 @@
         <source>Disable override demand</source>
         <target state="final">Überschreiben von Plugin-Einstellungen deaktivieren</target>
       </trans-unit>
+      <trans-unit id="flexforms_additional.disableMetaTags" resname="flexforms_additional.disableMetaTags" xml:space="preserve">
+        <source>Disables setting of meta tags</source>
+        <target state="final">Deaktiviert das Setzen von Meta-Tags</target>
+      </trans-unit>
       <trans-unit id="flexforms_additional.excludeAlreadyDisplayedAddress" resname="flexforms_additional.excludeAlreadyDisplayedAddress" xml:space="preserve">
         <source>Exclude already displayed address</source>
         <target state="final">Bereits angezeigte Adresse ausschließen</target>
@@ -383,7 +387,7 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. Diese F
       </trans-unit>
       <trans-unit id="extmng.showAdministrationModule" resname="extmng.showAdministrationModule" xml:space="preserve">
         <source>Show administration module:Backend module to administrate address records</source>
-        <target state="final">Zeige Administrationsmodul:Falls aktiviert, ist ein Backendmodul sichtbar, in dem die Artikel administriert werden können.</target>
+        <target state="final">Administrationsmodul anzeigen:Backend-Modul zur Verwaltung der Adressdatensätze</target>
       </trans-unit>
       <trans-unit id="extmng.rteForTeaser" resname="extmng.rteForTeaser" xml:space="preserve">
         <source>Enable a RTE for the teaser field.</source>
@@ -396,6 +400,10 @@ TCEFORM.tx_address_domain_model_address.categories.PAGE_TSCONFIG_ID=120. Diese F
       <trans-unit id="extmng.hidePageTreeForAdministrationModule" resname="extmng.hidePageTreeForAdministrationModule" xml:space="preserve">
         <source>Hide page tree for Administration module: To simplify the usability, hide the page tree for the administration module.</source>
         <target state="final">Seitenbaum für das Administrationsmodul ausblenden: Um die Benutzerfreundlichkeit zu vereinfachen, verstecken Sie den Seitenbaum für das Administrationsmodul.</target>
+      </trans-unit>
+      <trans-unit id="extmng.slugBehaviour" resname="extmng.slugBehaviour" xml:space="preserve">
+        <source>Slug behaviour: uniqueInSite: The same slug can be used for address in different sites. Use this setting *only* if no address records are shared between sites. "unique" means that same address title will lead to different slug names.</source>
+        <target state="final">Slug-Verhalten: Bei „uniqueInSite“ kann derselbe Slug für Adressen in verschiedenen Sites verwendet werden. Verwenden Sie diese Einstellung *nur*, wenn keine Adressdatensätze zwischen Sites geteilt werden. „unique“ bedeutet, dass gleiche Adresstitel zu unterschiedlichen Slugs führen.</target>
       </trans-unit>
       <trans-unit id="usersettings.overlay" resname="usersettings.overlay" xml:space="preserve">
         <source>Use this overlay for address categories in the Backend</source>

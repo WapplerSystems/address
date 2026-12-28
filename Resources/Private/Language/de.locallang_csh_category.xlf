@@ -7,6 +7,10 @@
         <source>Category record</source>
         <target state="final">Kategorie Datensatz</target>
       </trans-unit>
+      <trans-unit id=".details" resname=".details" xml:space="preserve">
+        <source>Category for address records.</source>
+        <target state="final">Kategorie für Adressdatensätze.</target>
+      </trans-unit>
       <trans-unit id="_.seeAlso" resname="_.seeAlso" xml:space="preserve">
         <source>See also the website http://www.address.com/</source>
         <target state="final">Siehe auch Webseite http://www.address.com/</target>
@@ -34,6 +38,10 @@
       <trans-unit id="description.description" resname="description.description" xml:space="preserve">
         <source>Optional description of a category.</source>
         <target state="final">Optionale Beschreibung</target>
+      </trans-unit>
+      <trans-unit id="single_pid.description" resname="single_pid.description" xml:space="preserve">
+        <source>Choose a page which is used to show the detail view of address records related with this category. This setting is overridden with a configured page inside the plugin's settings.</source>
+        <target state="final">Wählen Sie eine Seite, auf der die Detailansicht der Adressdatensätze dieser Kategorie angezeigt wird. Eine im Plugin konfigurierte Seite hat Vorrang vor dieser Einstellung.</target>
       </trans-unit>
       <trans-unit id="shortcut.description" resname="shortcut.description" xml:space="preserve">
         <source>Optional link of a category.</source>
