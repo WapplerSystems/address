@@ -51,9 +51,29 @@
         <source>Select the type which can be either a normal address record, a link to an internal page or a link to an external page.</source>
         <target state="final">Wählen Sie den Typ: ein normaler Adressdatensatz, ein Link auf eine interne Seite oder ein Link auf eine externe Seite.</target>
       </trans-unit>
+      <trans-unit id="istopaddress.description" resname="istopaddress.description" xml:space="preserve">
+        <source>Top address records can get a special treated concerning layout, sorting, ...</source>
+        <target state="final">Top-Adressen können bei Layout, Sortierung usw. besonders behandelt werden.</target>
+      </trans-unit>
+      <trans-unit id="author.description" resname="author.description" xml:space="preserve">
+        <source>Author of the address record</source>
+        <target state="final">Autor des Adressdatensatzes</target>
+      </trans-unit>
       <trans-unit id="author_email.description" resname="author_email.description" xml:space="preserve">
         <source>Email address of the author</source>
         <target state="final">E-Mail-Adresse des Autors</target>
+      </trans-unit>
+      <trans-unit id="datetime.description" resname="datetime.description" xml:space="preserve">
+        <source>Date of the address record</source>
+        <target state="final">Datum des Adressdatensatzes</target>
+      </trans-unit>
+      <trans-unit id="archive.description" resname="archive.description" xml:space="preserve">
+        <source>Archive date. A date is required if the address record should once be treated as archived address.</source>
+        <target state="final">Archivdatum. Ein Datum ist erforderlich, wenn der Adressdatensatz irgendwann als archiviert gelten soll.</target>
+      </trans-unit>
+      <trans-unit id="bodytext.description" resname="bodytext.description" xml:space="preserve">
+        <source>Main content of the address record</source>
+        <target state="final">Hauptinhalt des Adressdatensatzes</target>
       </trans-unit>
       <trans-unit id="categories.description" resname="categories.description" xml:space="preserve">
         <source>Select the categories which are related to this record.</source>
@@ -70,6 +90,14 @@
       <trans-unit id="description.description" resname="description.description" xml:space="preserve">
         <source>Define a description which can be used for SEO optimizations.</source>
         <target state="final">Zusätzliche Beschreibung die für Suchmaschinenoptimierung verwendet werden kann.</target>
+      </trans-unit>
+      <trans-unit id="related.description" resname="related.description" xml:space="preserve">
+        <source>Select related address records.</source>
+        <target state="final">Wählen Sie verwandte Adressdatensätze aus.</target>
+      </trans-unit>
+      <trans-unit id="related_from.description" resname="related_from.description" xml:space="preserve">
+        <source>Show address which select current address record as related.</source>
+        <target state="final">Zeigt Adressen an, die den aktuellen Adressdatensatz als verwandt ausgewählt haben.</target>
       </trans-unit>
       <trans-unit id="related_links.description" resname="related_links.description" xml:space="preserve">
         <source>Define related links to internal and external pages.</source>
