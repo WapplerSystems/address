@@ -118,6 +118,9 @@ $boot = static function (): void {
     // Edit restriction for address records
     $GLOBALS['TYPO3_CONF_VARS']['SC_OPTIONS']['t3lib/class.t3lib_tcemain.php']['processCmdmapClass']['address'] =
         DataHandler::class;
+    // Category edit restriction on save and flushing the category cache when a category is saved
+    $GLOBALS['TYPO3_CONF_VARS']['SC_OPTIONS']['t3lib/class.t3lib_tcemain.php']['processDatamapClass']['address'] =
+        DataHandler::class;
 
 
 
